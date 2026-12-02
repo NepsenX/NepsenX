@@ -1,12 +1,3 @@
----
-title: README
-colorFrom: blue
-colorTo: blue
-sdk: static
-pinned: true
-thumbnail: >-
-  https://cdn-uploads.huggingface.co/production/uploads/682166e8a2ff408c1dfc7e06/b_hVIDeifGDSxGZ68fUwk.png
----
 
 <div align="center">
 <img width="100%" height="100%" alt="GHBanner" src="https://github.com/NepsenX/NepsenX/blob/main/public/nepsenx-og.png?raw=true" />
