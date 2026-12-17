@@ -88,29 +88,30 @@ def mirror_one(item: dict) -> dict:
     replacements: dict[str, str] = {}
     files: list[dict] = []
 
-    for block in FACE_BLOCK.findall(css_text):
-        urls = FONT_URL.findall(block)
-        for font_url in urls:
-            parsed_font = urllib.parse.urlparse(font_url)
-            if parsed_font.scheme != "https" or parsed_font.hostname != "fonts.gstatic.com":
-                raise ValueError(f"Rejected external font file URL for {slug}: {font_url}")
-            if font_url in replacements:
-                continue
-            font_bytes = request(font_url)
-            if len(font_bytes) < 16 or font_bytes[:4] != b"wOF2":
-                raise ValueError(f"Downloaded file is not a WOFF2 font: {font_url}")
-            digest = sha256(font_bytes)
-            original_name = Path(urllib.parse.unquote(parsed_font.path)).name
-            safe_name = re.sub(r"[^A-Za-z0-9._-]", "-", original_name)
-            local_name = f"{Path(safe_name).stem}-{digest[:10]}.woff2"
-            replacements[font_url] = local_name
-            files.append({
-                "file": local_name,
-                "sourceUrl": font_url,
-                "sha256": digest,
-                "bytes": len(font_bytes),
-                "data": font_bytes,
-            })
+    # Scan the complete stylesheet rather than depending on one exact @font-face
+    # formatting style. Google Fonts can change CSS formatting between families.
+    font_urls = list(dict.fromkeys(FONT_URL.findall(css_text)))
+    for font_url in font_urls:
+        parsed_font = urllib.parse.urlparse(font_url)
+        if parsed_font.scheme != "https" or parsed_font.hostname != "fonts.gstatic.com":
+            raise ValueError(f"Rejected external font file URL for {slug}: {font_url}")
+        if font_url in replacements:
+            continue
+        font_bytes = request(font_url)
+        if len(font_bytes) < 16 or font_bytes[:4] != b"wOF2":
+            raise ValueError(f"Downloaded file is not a WOFF2 font: {font_url}")
+        digest = sha256(font_bytes)
+        original_name = Path(urllib.parse.unquote(parsed_font.path)).name
+        safe_name = re.sub(r"[^A-Za-z0-9._-]", "-", original_name)
+        local_name = f"{Path(safe_name).stem}-{digest[:10]}.woff2"
+        replacements[font_url] = local_name
+        files.append({
+            "file": local_name,
+            "sourceUrl": font_url,
+            "sha256": digest,
+            "bytes": len(font_bytes),
+            "data": font_bytes,
+        })
     if not files:
         raise RuntimeError(f"No WOFF2 files found for {slug}")
 
