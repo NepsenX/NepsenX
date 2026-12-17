@@ -161,6 +161,71 @@ def mirror_one(item: dict) -> dict:
         "files": clean_files,
     }
 
+
+def mirror_static_file(item: dict) -> dict:
+    """Mirror an explicitly pinned static JS/data file after checking its licence."""
+    source_url = item["url"]
+    license_url = item["licenseUrl"]
+    source = urllib.parse.urlparse(source_url)
+    license_source = urllib.parse.urlparse(license_url)
+    allowed_asset_hosts = {"cdn.jsdelivr.net", "cdnjs.cloudflare.com"}
+    allowed_license_hosts = {"cdn.jsdelivr.net", "cdnjs.cloudflare.com", "raw.githubusercontent.com"}
+    if source.scheme != "https" or source.hostname not in allowed_asset_hosts:
+        raise ValueError(f"Rejected static asset source: {source_url}")
+    if license_source.scheme != "https" or license_source.hostname not in allowed_license_hosts:
+        raise ValueError(f"Rejected license source: {license_url}")
+
+    license_bytes = request(license_url)
+    license_text = license_bytes.decode("utf-8", errors="replace").lower()
+    marker = str(item.get("licenseMarker") or "").lower()
+    if not marker or marker not in license_text:
+        raise RuntimeError(f"Upstream licence marker missing for {item['id']}; static file not mirrored.")
+
+    asset_bytes = request(source_url)
+    if not asset_bytes:
+        raise RuntimeError(f"Empty static asset: {source_url}")
+    asset_hash = sha256(asset_bytes)
+    license_hash = sha256(license_bytes)
+    fingerprint = sha256(
+        (str(item["version"]) + asset_hash + license_hash).encode("utf-8")
+    )[:16]
+
+    base = Path(item["destination"])
+    filename = str(item["filename"])
+    target_dir = PUBLIC / base / fingerprint
+    target_dir.mkdir(parents=True, exist_ok=True)
+    target = target_dir / filename
+    licence_target = target_dir / "LICENSE.txt"
+
+    # Content-addressed paths are immutable: never silently overwrite different bytes.
+    if target.exists() and sha256(target.read_bytes()) != asset_hash:
+        raise RuntimeError(f"Immutable asset path collision: {target}")
+    if not target.exists():
+        target.write_bytes(asset_bytes)
+    if licence_target.exists() and sha256(licence_target.read_bytes()) != license_hash:
+        raise RuntimeError(f"Immutable licence path collision: {licence_target}")
+    if not licence_target.exists():
+        licence_target.write_bytes(license_bytes)
+
+    relative = "/" + str((base / fingerprint / filename).as_posix())
+    return {
+        "id": item["id"],
+        "label": item.get("label", item["id"]),
+        "status": "mirrored",
+        "version": str(item["version"]),
+        "sourceUrl": source_url,
+        "path": relative,
+        "sha256": asset_hash,
+        "bytes": len(asset_bytes),
+        "contentType": item.get("contentType", "application/octet-stream"),
+        "licenseUrl": license_url,
+        "licenseSha256": license_hash,
+        "licensePath": "/" + str((base / fingerprint / "LICENSE.txt").as_posix()),
+        "dataLicenseUrl": item.get("dataLicenseUrl"),
+        "dataLicense": item.get("dataLicense"),
+        "purpose": item.get("purpose", ""),
+    }
+
 def main() -> int:
     config = json.loads(SOURCES.read_text(encoding="utf-8"))
     previous = {}
@@ -179,6 +244,16 @@ def main() -> int:
             failures.append({"slug": item.get("slug"), "error": str(exc)})
             results.append({"slug": item.get("slug"), "label": item.get("label"), "status": "failed-sync", "mirror": False, "error": str(exc)})
             print(f"ERROR {item.get('slug')}: {exc}", file=sys.stderr)
+    static_results = []
+    for item in config.get("staticFiles", []):
+        try:
+            static_results.append(mirror_static_file(item))
+            print(f"OK {item['id']}: static file mirrored")
+        except Exception as exc:
+            failures.append({"slug": item.get("id"), "error": str(exc)})
+            static_results.append({"id": item.get("id"), "label": item.get("label"), "status": "failed-sync", "error": str(exc)})
+            print(f"ERROR {item.get('id')}: {exc}", file=sys.stderr)
+
     catalog = {
         "schemaVersion": 1,
         "name": "NepsenX immutable vendor asset catalog",
@@ -186,6 +261,7 @@ def main() -> int:
         "generatedAt": datetime.now(timezone.utc).isoformat(),
         "policy": config.get("mirrorPolicy", {}),
         "fonts": results,
+        "staticFiles": static_results,
         "externalAssetsNotMirrored": config.get("externalAssetsNotMirrored", []),
         "liveSourcesNeverMirror": config.get("liveSourcesNeverMirror", []),
         "previousCatalogPreserved": bool(previous),
@@ -196,8 +272,9 @@ def main() -> int:
     mirrored_count = sum(1 for x in results if x.get("status") == "mirrored")
     if failures:
         print(f"{len(failures)} font source(s) need review; successful mirrors are preserved and listed in the catalogue.")
-    print(f"Mirrored {mirrored_count} / {len(config.get('fonts', []))} font families.")
-    return 0 if mirrored_count else 1
+    static_count = sum(1 for x in static_results if x.get("status") == "mirrored")
+    print(f"Mirrored {mirrored_count} / {len(config.get('fonts', []))} font families and {static_count} / {len(config.get('staticFiles', []))} static files.")
+    return 0 if mirrored_count or static_count else 1
 
 if __name__ == "__main__":
     raise SystemExit(main())
