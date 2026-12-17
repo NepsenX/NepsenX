@@ -275,6 +275,7 @@ def main() -> int:
         "policy": config.get("mirrorPolicy", {}),
         "fonts": results,
         "staticFiles": static_results,
+        "cursorPack": config.get("cursorPack"),
         "externalAssetsNotMirrored": config.get("externalAssetsNotMirrored", []),
         "liveSourcesNeverMirror": config.get("liveSourcesNeverMirror", []),
         "previousCatalogPreserved": bool(previous),
