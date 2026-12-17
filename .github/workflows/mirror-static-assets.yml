@@ -47,10 +47,10 @@ jobs:
           mirrored = [x for x in catalog["fonts"] if x["status"] == "mirrored"]
           assert mirrored, "No fonts were mirrored"
           for item in mirrored:
-              css = Path("public" + item["immutableStylesheet"]).read_text()
+              css = Path(item["immutableStylesheet"].lstrip("/")).read_text()
               assert "https://fonts.gstatic.com/" not in css
               for f in item["files"]:
-                  path = Path("public" + f["path"])
+                  path = Path(f["path"])
                   assert path.exists() and path.stat().st_size == f["bytes"]
                   assert path.read_bytes()[:4] == b"wOF2"
           print(f"Validated {len(mirrored)} font families")
