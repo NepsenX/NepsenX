@@ -215,7 +215,7 @@
       "policy": "Do not copy into vendor assets; keep Control Room as its authoritative live source."
     }
   ],
-  "syncRevision": 6,
+  "syncRevision": 7,
   "syncNote": "Trigger initial immutable font sync after workflow regex correction.",
   "staticFiles": [
     {
@@ -941,6 +941,21 @@
       "immutableVersionPath": true,
       "licenseDestination": "vendor/icons/meteocons/svg-static/0.1.0",
       "licenseFilename": "LICENSE.txt"
+    },
+    {
+      "id": "qrcodejs",
+      "label": "QRCode.js · client-side QR generator",
+      "version": "1.0.0",
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js",
+      "licenseUrl": "https://raw.githubusercontent.com/davidshimjs/qrcodejs/master/LICENSE",
+      "licenseMarker": "The MIT License (MIT)",
+      "destination": "vendor/js/qrcodejs/1.0.0",
+      "filename": "qrcode.min.js",
+      "contentType": "application/javascript",
+      "purpose": "Local-only QR code generation for the legacy NepsenX homepage; replaces the external QR-server image API.",
+      "immutableVersionPath": true,
+      "licenseDestination": "vendor/js/qrcodejs/1.0.0",
+      "licenseFilename": "LICENSE.txt"
     }
   ],
   "cursorPack": {
@@ -977,5 +992,15 @@
       "thunderstorms-rain"
     ],
     "note": "Only the eleven icons selected by the current weather-code mapper are hosted; no weather API response or location is cached here."
+  },
+  "qrCodeGenerator": {
+    "id": "qrcodejs",
+    "name": "QRCode.js",
+    "version": "1.0.0",
+    "sourceRepository": "https://github.com/davidshimjs/qrcodejs",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/davidshimjs/qrcodejs/master/LICENSE",
+    "hostedPath": "/public/vendor/js/qrcodejs/1.0.0/qrcode.min.js",
+    "usage": "Client-side only; no QR-generation API request."
   }
 }
