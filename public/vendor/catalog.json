@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "NepsenX immutable vendor asset catalog",
   "origin": "https://content.nepsenx.us.ci",
-  "generatedAt": "2026-12-17T10:33:07.958937+00:00",
+  "generatedAt": "2026-12-17T10:40:33.287550+00:00",
   "policy": {
     "strategy": "content-addressed immutable folders",
     "immutablePath": "/public/vendor/fonts/<family>/<fingerprint>/",
@@ -1646,6 +1646,26 @@
       ]
     }
   ],
+  "staticFiles": [
+    {
+      "id": "world-atlas-countries-110m",
+      "label": "World Atlas countries-110m TopoJSON",
+      "status": "failed-sync",
+      "error": "Upstream licence marker missing for world-atlas-countries-110m; static file not mirrored."
+    },
+    {
+      "id": "parallax-3.1.0",
+      "label": "Parallax.js",
+      "status": "failed-sync",
+      "error": "Upstream licence marker missing for parallax-3.1.0; static file not mirrored."
+    },
+    {
+      "id": "jquery-2.1.3",
+      "label": "jQuery",
+      "status": "failed-sync",
+      "error": "HTTP Error 404: Not Found"
+    }
+  ],
   "externalAssetsNotMirrored": [
     {
       "id": "aquire",
@@ -1691,5 +1711,18 @@
     }
   ],
   "previousCatalogPreserved": true,
-  "failures": []
+  "failures": [
+    {
+      "slug": "world-atlas-countries-110m",
+      "error": "Upstream licence marker missing for world-atlas-countries-110m; static file not mirrored."
+    },
+    {
+      "slug": "parallax-3.1.0",
+      "error": "Upstream licence marker missing for parallax-3.1.0; static file not mirrored."
+    },
+    {
+      "slug": "jquery-2.1.3",
+      "error": "HTTP Error 404: Not Found"
+    }
+  ]
 }
