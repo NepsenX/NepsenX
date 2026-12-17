@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "NepsenX immutable vendor asset catalog",
   "origin": "https://content.nepsenx.us.ci",
-  "generatedAt": "2026-12-17T13:38:32.577964+00:00",
+  "generatedAt": "2026-12-17T14:01:44.739768+00:00",
   "policy": {
     "strategy": "content-addressed immutable folders",
     "immutablePath": "/public/vendor/fonts/<family>/<fingerprint>/",
@@ -2558,6 +2558,25 @@
       "dataLicenseUrl": null,
       "dataLicense": null,
       "purpose": "Static weather-condition artwork. API provides only the condition code; SVG is local and version-pinned."
+    },
+    {
+      "id": "qrcodejs",
+      "label": "QRCode.js · client-side QR generator",
+      "status": "mirrored",
+      "version": "1.0.0",
+      "sourceUrl": "https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js",
+      "path": "/public/vendor/js/qrcodejs/1.0.0/qrcode.min.js",
+      "sha256": "c541ef06327885a8415bca8df6071e14189b4855336def4f36db54bde8484f36",
+      "bytes": 19927,
+      "contentType": "application/javascript",
+      "licenseUrl": "https://raw.githubusercontent.com/davidshimjs/qrcodejs/master/LICENSE",
+      "licenseSha256": "aaa1f349028a59432eb00222b8ddfe4d2ccebdce04cf8348dcb8d41b7068107b",
+      "licensePath": "/public/vendor/js/qrcodejs/1.0.0/LICENSE.txt",
+      "fingerprint": "d44478704f674c66",
+      "pathMode": "source-commit",
+      "dataLicenseUrl": null,
+      "dataLicense": null,
+      "purpose": "Local-only QR code generation for the legacy NepsenX homepage; replaces the external QR-server image API."
     }
   ],
   "cursorPack": {
