@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "NepsenX immutable vendor asset catalog",
   "origin": "https://content.nepsenx.us.ci",
-  "generatedAt": "2026-12-17T10:32:39.594404+00:00",
+  "generatedAt": "2026-12-17T10:33:07.958937+00:00",
   "policy": {
     "strategy": "content-addressed immutable folders",
     "immutablePath": "/public/vendor/fonts/<family>/<fingerprint>/",
@@ -1690,6 +1690,6 @@
       "policy": "Do not copy into vendor assets; keep Control Room as its authoritative live source."
     }
   ],
-  "previousCatalogPreserved": false,
+  "previousCatalogPreserved": true,
   "failures": []
 }
