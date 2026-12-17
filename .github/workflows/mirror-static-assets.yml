@@ -53,7 +53,16 @@ jobs:
                   path = Path(f["path"].lstrip("/"))
                   assert path.exists() and path.stat().st_size == f["bytes"]
                   assert path.read_bytes()[:4] == b"wOF2"
-          print(f"Validated {len(mirrored)} font families")
+          for item in catalog.get("staticFiles", []):
+              assert item["status"] == "mirrored", item
+              path = Path(item["path"].lstrip("/"))
+              licence = Path(item["licensePath"].lstrip("/"))
+              assert path.exists() and path.stat().st_size == item["bytes"]
+              assert licence.exists()
+              import hashlib
+              assert hashlib.sha256(path.read_bytes()).hexdigest() == item["sha256"]
+              assert hashlib.sha256(licence.read_bytes()).hexdigest() == item["licenseSha256"]
+          print(f"Validated {len(mirrored)} font families and {len(catalog.get('staticFiles', []))} static files")
           PY
 
       - name: Commit immutable mirrors and latest aliases
