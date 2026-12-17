@@ -214,5 +214,7 @@
       "description": "api.json and other mutable runtime JSON",
       "policy": "Do not copy into vendor assets; keep Control Room as its authoritative live source."
     }
-  ]
+  ],
+  "syncRevision": 2,
+  "syncNote": "Trigger initial immutable font sync after workflow regex correction."
 }
