@@ -215,6 +215,46 @@
       "policy": "Do not copy into vendor assets; keep Control Room as its authoritative live source."
     }
   ],
-  "syncRevision": 2,
-  "syncNote": "Trigger initial immutable font sync after workflow regex correction."
+  "syncRevision": 3,
+  "syncNote": "Trigger initial immutable font sync after workflow regex correction.",
+  "staticFiles": [
+    {
+      "id": "world-atlas-countries-110m",
+      "label": "World Atlas countries-110m TopoJSON",
+      "version": "2.0.2",
+      "url": "https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json",
+      "licenseUrl": "https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/LICENSE",
+      "licenseMarker": "permission to use, copy, modify, and/or distribute this software for any purpose with or without fee is hereby granted",
+      "dataLicenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "dataLicense": "Public domain (Natural Earth 4.1.0 vector data)",
+      "destination": "vendor/data/world-atlas/2.0.2/countries-110m",
+      "filename": "countries-110m.json",
+      "contentType": "application/json",
+      "purpose": "Static geography dataset used by NetworkMap. Pin the exact semver release; do not fetch latest."
+    },
+    {
+      "id": "parallax-3.1.0",
+      "label": "Parallax.js",
+      "version": "3.1.0",
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/parallax/3.1.0/parallax.min.js",
+      "licenseUrl": "https://raw.githubusercontent.com/wagerfield/parallax/master/LICENSE",
+      "licenseMarker": "permission is hereby granted, free of charge, to any person obtaining a copy",
+      "destination": "vendor/js/parallax/3.1.0",
+      "filename": "parallax.min.js",
+      "contentType": "application/javascript",
+      "purpose": "Legacy 404 page dependency; pinned to the version already imported by the source."
+    },
+    {
+      "id": "jquery-2.1.3",
+      "label": "jQuery",
+      "version": "2.1.3",
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/jquery/2.1.3/jquery.min.js",
+      "licenseUrl": "https://raw.githubusercontent.com/jquery/jquery/2.1.3/LICENSE.txt",
+      "licenseMarker": "permission is hereby granted, free of charge, to any person obtaining a copy",
+      "destination": "vendor/js/jquery/2.1.3",
+      "filename": "jquery.min.js",
+      "contentType": "application/javascript",
+      "purpose": "Legacy 404 page dependency; keep separate from the already-present jQuery 3.3.1 file."
+    }
+  ]
 }
