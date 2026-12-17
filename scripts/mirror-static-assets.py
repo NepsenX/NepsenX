@@ -176,8 +176,8 @@ def mirror_static_file(item: dict) -> dict:
         raise ValueError(f"Rejected license source: {license_url}")
 
     license_bytes = request(license_url)
-    license_text = license_bytes.decode("utf-8", errors="replace").lower()
-    marker = str(item.get("licenseMarker") or "").lower()
+    license_text = " ".join(license_bytes.decode("utf-8", errors="replace").split()).lower()
+    marker = " ".join(str(item.get("licenseMarker") or "").split()).lower()
     if not marker or marker not in license_text:
         raise RuntimeError(f"Upstream licence marker missing for {item['id']}; static file not mirrored.")
 
