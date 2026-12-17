@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "NepsenX immutable vendor asset catalog",
   "origin": "https://content.nepsenx.us.ci",
-  "generatedAt": "2026-12-17T10:44:47.345689+00:00",
+  "generatedAt": "2026-12-17T10:45:24.699199+00:00",
   "policy": {
     "strategy": "content-addressed immutable folders",
     "immutablePath": "/public/vendor/fonts/<family>/<fingerprint>/",
@@ -759,30 +759,9 @@
     {
       "slug": "dm-sans",
       "label": "DM Sans",
-      "status": "mirrored",
-      "version": "f8c437d0e0b20c65",
-      "sourceCss": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap",
-      "license": "https://raw.githubusercontent.com/google/fonts/main/ofl/dmsans/OFL.txt",
-      "licenseType": "OFL.txt",
-      "licenseSha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
-      "stylesheet": "/public/vendor/fonts/dm-sans/latest.css",
-      "immutableStylesheet": "/public/vendor/fonts/dm-sans/f8c437d0e0b20c65/style.css",
-      "files": [
-        {
-          "file": "rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu6-K6h9Q-a5d38fe99f.woff2",
-          "sourceUrl": "https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu6-K6h9Q.woff2",
-          "sha256": "a5d38fe99f930275684999b462c7123faa063d9e44e73b4b241723d884aa0f49",
-          "bytes": 18228,
-          "path": "/public/vendor/fonts/dm-sans/f8c437d0e0b20c65/files/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu6-K6h9Q-a5d38fe99f.woff2"
-        },
-        {
-          "file": "rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4-9fea608a94.woff2",
-          "sourceUrl": "https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4.woff2",
-          "sha256": "9fea608a947e67020c33cad9a6fe3d60c54119dfb8cff87768a8117a15ed7543",
-          "bytes": 36932,
-          "path": "/public/vendor/fonts/dm-sans/f8c437d0e0b20c65/files/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4-9fea608a94.woff2"
-        }
-      ]
+      "status": "failed-sync",
+      "mirror": false,
+      "error": "No WOFF2 files found for dm-sans"
     },
     {
       "slug": "manrope",
@@ -1744,5 +1723,10 @@
     }
   ],
   "previousCatalogPreserved": true,
-  "failures": []
+  "failures": [
+    {
+      "slug": "dm-sans",
+      "error": "No WOFF2 files found for dm-sans"
+    }
+  ]
 }
