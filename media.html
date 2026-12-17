@@ -43,7 +43,7 @@ async function loadBase(){
  status.textContent="Loading exact powers for base "+base+"…";rows.innerHTML='<tr><td colspan="3" style="padding:14px">Loading…</td></tr>';
  try{
   let data=cache.get(key);
-  if(!data){const url="https://raw.githubusercontent.com/NepsenX/NepsenX/main/data/comodel/powers/base-"+String(start).padStart(3,"0")+"-"+String(end).padStart(3,"0")+".json";const response=await fetch(url);if(!response.ok)throw new Error("Dataset request failed ("+response.status+")");data=await response.json();cache.set(key,data)}
+  if(!data){const url="https://content.nepsenx.us.ci/data/comodel/powers/base-"+String(start).padStart(3,"0")+"-"+String(end).padStart(3,"0")+".json";const response=await fetch(url);if(!response.ok)throw new Error("Dataset request failed ("+response.status+")");data=await response.json();cache.set(key,data)}
   const baseIndex=base-start;const values=data.powers[baseIndex];if(!values)throw new Error("Base row not found in dataset");
   allRows=values.map((value,i)=>({base,exponent:i+1,value}));page=0;render();status.textContent="Loaded base "+base+" from public JSON dataset.";
  }catch(e){allRows=[];render();status.textContent="Could not load power data: "+e.message}
@@ -63,11 +63,11 @@ baseSelect.addEventListener("change",loadBase);search.addEventListener("input",(
 function render(){const q=$("filter").value.toLowerCase().trim();const list=assets.filter(x=>(x.name+" "+x.repo+" "+x.path).toLowerCase().includes(q));$("galleryGrid").innerHTML=list.map(x=>'<article class="media-card"><a href="'+NX.url(x.raw)+'" target="_blank" rel="noopener"><img loading="lazy" src="'+NX.url(x.raw)+'" alt="'+NX.esc(x.name)+'" onerror="this.style.opacity=.25"></a><div class="media-caption"><strong>'+NX.esc(x.name)+'</strong><small>'+NX.esc(x.repo)+' · '+NX.esc(x.path)+'</small><a href="'+NX.url(x.page)+'" target="_blank" rel="noopener">Open source file ↗</a></div></article>').join("")||'<div class="empty">No images matched this filter.</div>';$("summary").textContent=list.length+" image assets shown · "+assets.length+" indexed";}
 async function load(){assets=[];$("status").textContent="Loading NepsenX public media manifest…";$("galleryGrid").innerHTML="";
 try{
- const manifestResponse=await fetch("https://db-nepsenx.pages.dev/assets.json");
+ const manifestResponse=await fetch("https://content.nepsenx.us.ci/assets.json");
  if(!manifestResponse.ok)throw Error("Public media manifest returned "+manifestResponse.status);
  const manifest=await manifestResponse.json();
  (manifest.assets||[]).forEach(a=>assets.push({name:a.file,repo:"NepsenX public folder · "+(a.category||"media"),path:"public/"+a.file,raw:a.url,page:a.source||a.url,title:a.title||a.file}));
- render();$("status").textContent=(manifest.assets||[]).length+" public-folder assets loaded from db-nepsenx.pages.dev/assets.json. Checking GitHub project images…";
+ render();$("status").textContent=(manifest.assets||[]).length+" public-folder assets loaded from content.nepsenx.us.ci/assets.json. Checking GitHub project images…";
  try{
   const repos=await NX.get("https://api.github.com/users/NepsenX/repos?type=owner&sort=updated&per_page=100");
   const selected=repos.filter(r=>!r.private).slice(0,25);let cursor=0;
@@ -75,7 +75,7 @@ try{
   await Promise.all([worker(),worker(),worker(),worker()]);const seen=new Set();assets=assets.filter(a=>{if(seen.has(a.raw))return false;seen.add(a.raw);return true});
  }catch(e){$("status").textContent="Public-folder assets loaded; GitHub image indexing was limited: "+e.message}
  assets.sort((a,b)=>a.repo.localeCompare(b.repo)||a.path.localeCompare(b.path));render();$("status").textContent="Loaded "+assets.length+" unique public media assets, including the db-nepsenx public folder and accessible GitHub repositories.";
-}catch(e){$("status").textContent="Could not load the public media manifest: "+e.message+" — check db-nepsenx.pages.dev/assets.json."}
+}catch(e){$("status").textContent="Could not load the public media manifest: "+e.message+" — check content.nepsenx.us.ci/assets.json."}
 }
 $("filter").addEventListener("input",render);$("reload").addEventListener("click",load);load();
 })();
