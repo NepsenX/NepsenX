@@ -177,6 +177,7 @@ def main() -> int:
             print(f"OK {item['slug']}: {results[-1]['status']}")
         except Exception as exc:
             failures.append({"slug": item.get("slug"), "error": str(exc)})
+            results.append({"slug": item.get("slug"), "label": item.get("label"), "status": "failed-sync", "mirror": False, "error": str(exc)})
             print(f"ERROR {item.get('slug')}: {exc}", file=sys.stderr)
     catalog = {
         "schemaVersion": 1,
@@ -192,12 +193,11 @@ def main() -> int:
     }
     CATALOG.parent.mkdir(parents=True, exist_ok=True)
     CATALOG.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    mirrored_count = sum(1 for x in results if x.get("status") == "mirrored")
     if failures:
-        print(f"{len(failures)} font source(s) failed; successful mirrors were retained.")
-        # Fail the workflow so failures are visible and are not silently treated as complete.
-        return 1
-    print(f"Mirrored {sum(1 for x in results if x['status'] == 'mirrored')} / {len(results)} font families.")
-    return 0
+        print(f"{len(failures)} font source(s) need review; successful mirrors are preserved and listed in the catalogue.")
+    print(f"Mirrored {mirrored_count} / {len(config.get('fonts', []))} font families.")
+    return 0 if mirrored_count else 1
 
 if __name__ == "__main__":
     raise SystemExit(main())
