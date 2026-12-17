@@ -1,0 +1,1695 @@
+{
+  "schemaVersion": 1,
+  "name": "NepsenX immutable vendor asset catalog",
+  "origin": "https://content.nepsenx.us.ci",
+  "generatedAt": "2026-12-17T10:32:39.594404+00:00",
+  "policy": {
+    "strategy": "content-addressed immutable folders",
+    "immutablePath": "/public/vendor/fonts/<family>/<fingerprint>/",
+    "stableAlias": "/public/vendor/fonts/<family>/latest.css",
+    "keepPreviousVersions": true,
+    "requireLicenseFile": true,
+    "allowedLicenseMarkers": [
+      "SIL OPEN FONT LICENSE",
+      "APACHE LICENSE",
+      "UBUNTU FONT LICENCE",
+      "UBUNTU FONT LICENSE"
+    ],
+    "allowedFontHosts": [
+      "fonts.gstatic.com"
+    ],
+    "allowedCssHost": "fonts.googleapis.com"
+  },
+  "fonts": [
+    {
+      "slug": "inter",
+      "label": "Inter",
+      "status": "mirrored",
+      "version": "02fbca451caa25fd",
+      "sourceCss": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap",
+      "license": "https://raw.githubusercontent.com/google/fonts/main/ofl/inter/OFL.txt",
+      "licenseType": "OFL.txt",
+      "licenseSha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57",
+      "stylesheet": "/public/vendor/fonts/inter/latest.css",
+      "immutableStylesheet": "/public/vendor/fonts/inter/02fbca451caa25fd/style.css",
+      "files": [
+        {
+          "file": "UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc-3dbdfc8123.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2",
+          "sha256": "3dbdfc81234bd786067d769931f1d0906c68d28680f642b5a3f2de7b46abb0fe",
+          "bytes": 25988,
+          "path": "/public/vendor/fonts/inter/02fbca451caa25fd/files/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc-3dbdfc8123.woff2"
+        },
+        {
+          "file": "UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc-1edcfd00ad.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2",
+          "sha256": "1edcfd00add24ab7d3d5615c581ebcfcb05f18490679092d25ed39551dba086c",
+          "bytes": 18780,
+          "path": "/public/vendor/fonts/inter/02fbca451caa25fd/files/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc-1edcfd00ad.woff2"
+        },
+        {
+          "file": "UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc-9f4d457df5.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2",
+          "sha256": "9f4d457df581f97116a801ebbb317f42fd18c15362ac63622dcd783d757de798",
+          "bytes": 11332,
+          "path": "/public/vendor/fonts/inter/02fbca451caa25fd/files/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc-9f4d457df5.woff2"
+        },
+        {
+          "file": "UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc-3200c2fa36.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2",
+          "sha256": "3200c2fa36ae1ea9bf3090889e9c3fb97cab4422df551400eb46c2dca3c93ae3",
+          "bytes": 18908,
+          "path": "/public/vendor/fonts/inter/02fbca451caa25fd/files/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc-3200c2fa36.woff2"
+        },
+        {
+          "file": "UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc-b3d4ae8f6a.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2",
+          "sha256": "b3d4ae8f6a279afbc6693def1554dfdd725aa35e3fef0ded09e227c644a858be",
+          "bytes": 10300,
+          "path": "/public/vendor/fonts/inter/02fbca451caa25fd/files/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc-b3d4ae8f6a.woff2"
+        },
+        {
+          "file": "UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc-8bfb02595f.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2",
+          "sha256": "8bfb02595f5ea5b0869793008207c2b3cd9f8bebb4760c53f761c23c5d80b110",
+          "bytes": 85164,
+          "path": "/public/vendor/fonts/inter/02fbca451caa25fd/files/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc-8bfb02595f.woff2"
+        },
+        {
+          "file": "UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7-7607354f1c.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+          "sha256": "7607354f1c7c3affaa83d5efbc70b35528d5f4a9d2976f5537c21a5ffc9caa90",
+          "bytes": 48368,
+          "path": "/public/vendor/fonts/inter/02fbca451caa25fd/files/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7-7607354f1c.woff2"
+        }
+      ]
+    },
+    {
+      "slug": "roboto",
+      "label": "Roboto",
+      "status": "mirrored",
+      "version": "7851057478aa1afd",
+      "sourceCss": "https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap",
+      "license": "https://raw.githubusercontent.com/google/fonts/main/ofl/roboto/OFL.txt",
+      "licenseType": "OFL.txt",
+      "licenseSha256": "061402327a96aadb0bfb694a960ed289ecd38d383e396243831ab81feb109c41",
+      "stylesheet": "/public/vendor/fonts/roboto/latest.css",
+      "immutableStylesheet": "/public/vendor/fonts/roboto/7851057478aa1afd/style.css",
+      "files": [
+        {
+          "file": "KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3GUBGEe-01f94d674d.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3GUBGEe.woff2",
+          "sha256": "01f94d674db55952c35898fa4da22c3e7065c3cc4dbbcc9cb7beb8b6b017fbc9",
+          "bytes": 36652,
+          "path": "/public/vendor/fonts/roboto/7851057478aa1afd/files/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3GUBGEe-01f94d674d.woff2"
+        },
+        {
+          "file": "KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3iUBGEe-481dd0c01e.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3iUBGEe.woff2",
+          "sha256": "481dd0c01e6bbb129fd147eb5d8571016193cba141c4627ca60ceabdb5a46ea8",
+          "bytes": 23664,
+          "path": "/public/vendor/fonts/roboto/7851057478aa1afd/files/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3iUBGEe-481dd0c01e.woff2"
+        },
+        {
+          "file": "KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3CUBGEe-ec7769b089.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3CUBGEe.woff2",
+          "sha256": "ec7769b089813996276482bbe7017adfffdd6c7543fd1f76244e2ffc1138ed86",
+          "bytes": 4348,
+          "path": "/public/vendor/fonts/roboto/7851057478aa1afd/files/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3CUBGEe-ec7769b089.woff2"
+        },
+        {
+          "file": "KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3-UBGEe-97fbf7bd0b.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3-UBGEe.woff2",
+          "sha256": "97fbf7bd0b4579e632392a4f483acdae73cbf59ad90c1e5d2c5ec4044c377fce",
+          "bytes": 17624,
+          "path": "/public/vendor/fonts/roboto/7851057478aa1afd/files/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3-UBGEe-97fbf7bd0b.woff2"
+        },
+        {
+          "file": "KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMawCUBGEe-7cb4281a0c.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMawCUBGEe.woff2",
+          "sha256": "7cb4281a0ccc84cc18617842c639fc66541cbef94a9dd245c754700210b4fcec",
+          "bytes": 41348,
+          "path": "/public/vendor/fonts/roboto/7851057478aa1afd/files/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMawCUBGEe-7cb4281a0c.woff2"
+        },
+        {
+          "file": "KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMaxKUBGEe-2addf2d86d.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMaxKUBGEe.woff2",
+          "sha256": "2addf2d86d7a5778653b36d551e97a39da52855f82fac7461cfc1bd86d460aed",
+          "bytes": 20556,
+          "path": "/public/vendor/fonts/roboto/7851057478aa1afd/files/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMaxKUBGEe-2addf2d86d.woff2"
+        },
+        {
+          "file": "KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3OUBGEe-0b60bbe04e.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3OUBGEe.woff2",
+          "sha256": "0b60bbe04e9c479444b31270a72179f53e400beee57b7dd176c08e5e2e716831",
+          "bytes": 14340,
+          "path": "/public/vendor/fonts/roboto/7851057478aa1afd/files/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3OUBGEe-0b60bbe04e.woff2"
+        },
+        {
+          "file": "KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3KUBGEe-cedb374b05.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3KUBGEe.woff2",
+          "sha256": "cedb374b05a35034cf96db185db4eeb8f8ce49e1a56197673702ff11b5533d6e",
+          "bytes": 29392,
+          "path": "/public/vendor/fonts/roboto/7851057478aa1afd/files/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3KUBGEe-cedb374b05.woff2"
+        },
+        {
+          "file": "KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA-1404ca348b.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2",
+          "sha256": "1404ca348bd75ef836f4dd8b6f2cc719458642d1237c368296b2fc652dca47dc",
+          "bytes": 43136,
+          "path": "/public/vendor/fonts/roboto/7851057478aa1afd/files/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA-1404ca348b.woff2"
+        }
+      ]
+    },
+    {
+      "slug": "open-sans",
+      "label": "Open Sans",
+      "status": "mirrored",
+      "version": "6600c22cf5ef459b",
+      "sourceCss": "https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap",
+      "license": "https://raw.githubusercontent.com/google/fonts/main/ofl/opensans/OFL.txt",
+      "licenseType": "OFL.txt",
+      "licenseSha256": "fbbbcfef55318de350562559b671360de6d597112ecc5c73881b05092db89602",
+      "stylesheet": "/public/vendor/fonts/open-sans/latest.css",
+      "immutableStylesheet": "/public/vendor/fonts/open-sans/6600c22cf5ef459b/style.css",
+      "files": [
+        {
+          "file": "memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSKmu1aB-95dd03b930.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/opensans/v44/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSKmu1aB.woff2",
+          "sha256": "95dd03b930aca04ab393f625101f7367e3abc83b3b09e6074de1fc081ba6fd1c",
+          "bytes": 49268,
+          "path": "/public/vendor/fonts/open-sans/6600c22cf5ef459b/files/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSKmu1aB-95dd03b930.woff2"
+        },
+        {
+          "file": "memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSumu1aB-2809606237.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/opensans/v44/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSumu1aB.woff2",
+          "sha256": "2809606237a64bd9c1461e727f369ddfd77a350e4900fffe64e8bfe16a2b3454",
+          "bytes": 26588,
+          "path": "/public/vendor/fonts/open-sans/6600c22cf5ef459b/files/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSumu1aB-2809606237.woff2"
+        },
+        {
+          "file": "memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSOmu1aB-197ef1e487.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/opensans/v44/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSOmu1aB.woff2",
+          "sha256": "197ef1e4874d6f8f59bcb8f303029b7fd40aebd7a23aa96c1b649b3faea5d57c",
+          "bytes": 4504,
+          "path": "/public/vendor/fonts/open-sans/6600c22cf5ef459b/files/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSOmu1aB-197ef1e487.woff2"
+        },
+        {
+          "file": "memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSymu1aB-08ea4cf0a7.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/opensans/v44/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSymu1aB.woff2",
+          "sha256": "08ea4cf0a7c61077656395aa7dc728a6d184ee4bdae03a1bc34c17ee97e8f31c",
+          "bytes": 21332,
+          "path": "/public/vendor/fonts/open-sans/6600c22cf5ef459b/files/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSymu1aB-08ea4cf0a7.woff2"
+        },
+        {
+          "file": "memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTS2mu1aB-7abb700b28.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/opensans/v44/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTS2mu1aB.woff2",
+          "sha256": "7abb700b280437b795e68b3a85a1dcbfdf04bb815555762033ade4f7894f2554",
+          "bytes": 16920,
+          "path": "/public/vendor/fonts/open-sans/6600c22cf5ef459b/files/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTS2mu1aB-7abb700b28.woff2"
+        },
+        {
+          "file": "memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTVOmu1aB-a093b88825.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/opensans/v44/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTVOmu1aB.woff2",
+          "sha256": "a093b888254afd7deb8e37cccfd434e7d06ed47d22cfed9621631d80e1e81554",
+          "bytes": 51912,
+          "path": "/public/vendor/fonts/open-sans/6600c22cf5ef459b/files/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTVOmu1aB-a093b88825.woff2"
+        },
+        {
+          "file": "memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTUGmu1aB-8f80f993e5.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/opensans/v44/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTUGmu1aB.woff2",
+          "sha256": "8f80f993e523f2e6c2d097552740fd26331658da23ffad31d26edcdd3aeec370",
+          "bytes": 26596,
+          "path": "/public/vendor/fonts/open-sans/6600c22cf5ef459b/files/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTUGmu1aB-8f80f993e5.woff2"
+        },
+        {
+          "file": "memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSCmu1aB-cc762462ea.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/opensans/v44/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSCmu1aB.woff2",
+          "sha256": "cc762462ea67b7815649ea3cc005699e3b95b3244b59eb2ce2d22e3ad33497c2",
+          "bytes": 16496,
+          "path": "/public/vendor/fonts/open-sans/6600c22cf5ef459b/files/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSCmu1aB-cc762462ea.woff2"
+        },
+        {
+          "file": "memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSGmu1aB-d5bab8e287.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/opensans/v44/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSGmu1aB.woff2",
+          "sha256": "d5bab8e28732fe3d10dcef4f77b9c248605bbb2a87d289a2539251ceafab536a",
+          "bytes": 35156,
+          "path": "/public/vendor/fonts/open-sans/6600c22cf5ef459b/files/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSGmu1aB-d5bab8e287.woff2"
+        },
+        {
+          "file": "memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTS-muw-d8e4fe0452.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/opensans/v44/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTS-muw.woff2",
+          "sha256": "d8e4fe0452aa2076429a9bb5d8757d00a994dd95986cf950e9a1a371b9a072a0",
+          "bytes": 48320,
+          "path": "/public/vendor/fonts/open-sans/6600c22cf5ef459b/files/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTS-muw-d8e4fe0452.woff2"
+        }
+      ]
+    },
+    {
+      "slug": "lato",
+      "label": "Lato",
+      "status": "mirrored",
+      "version": "4dcac82c02bcd7ca",
+      "sourceCss": "https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap",
+      "license": "https://raw.githubusercontent.com/google/fonts/main/ofl/lato/OFL.txt",
+      "licenseType": "OFL.txt",
+      "licenseSha256": "74ba064d03f1f1c4a952da936c3eb71866c34404916734de3cae73b34357e59e",
+      "stylesheet": "/public/vendor/fonts/lato/latest.css",
+      "immutableStylesheet": "/public/vendor/fonts/lato/4dcac82c02bcd7ca/style.css",
+      "files": [
+        {
+          "file": "S6uyw4BMUTPHjxAwXjeu-8b9fc97370.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/lato/v25/S6uyw4BMUTPHjxAwXjeu.woff2",
+          "sha256": "8b9fc9737043f88c1a9a7195c27a239bd329cc33d928ffb67736c61ae7a1dbbd",
+          "bytes": 5612,
+          "path": "/public/vendor/fonts/lato/4dcac82c02bcd7ca/files/S6uyw4BMUTPHjxAwXjeu-8b9fc97370.woff2"
+        },
+        {
+          "file": "S6uyw4BMUTPHjx4wXg-918b7dc3e2.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/lato/v25/S6uyw4BMUTPHjx4wXg.woff2",
+          "sha256": "918b7dc3e2e2d015c16ce08b57bcb64d2253bafc1707658f361e72865498e537",
+          "bytes": 23580,
+          "path": "/public/vendor/fonts/lato/4dcac82c02bcd7ca/files/S6uyw4BMUTPHjx4wXg-918b7dc3e2.woff2"
+        },
+        {
+          "file": "S6u9w4BMUTPHh6UVSwaPGR_p-3a5797f440.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh6UVSwaPGR_p.woff2",
+          "sha256": "3a5797f440bc67b59830cad81e59a71011e35cb45ed7f747b61a69b0a9b0d6ae",
+          "bytes": 5552,
+          "path": "/public/vendor/fonts/lato/4dcac82c02bcd7ca/files/S6u9w4BMUTPHh6UVSwaPGR_p-3a5797f440.woff2"
+        },
+        {
+          "file": "S6u9w4BMUTPHh6UVSwiPGQ-c447dd7677.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh6UVSwiPGQ.woff2",
+          "sha256": "c447dd7677b419db7b21dbdfc6277c7816a913ffda76fd2e52702df538de0e49",
+          "bytes": 23040,
+          "path": "/public/vendor/fonts/lato/4dcac82c02bcd7ca/files/S6u9w4BMUTPHh6UVSwiPGQ-c447dd7677.woff2"
+        }
+      ]
+    },
+    {
+      "slug": "montserrat",
+      "label": "Montserrat",
+      "status": "mirrored",
+      "version": "1a9e03bdfde8f9b4",
+      "sourceCss": "https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap",
+      "license": "https://raw.githubusercontent.com/google/fonts/main/ofl/montserrat/OFL.txt",
+      "licenseType": "OFL.txt",
+      "licenseSha256": "8b7141c03fa4f8d44e6345d5d4931709290f0f67875e452e95ac1fd3a027802e",
+      "stylesheet": "/public/vendor/fonts/montserrat/latest.css",
+      "immutableStylesheet": "/public/vendor/fonts/montserrat/1a9e03bdfde8f9b4/style.css",
+      "files": [
+        {
+          "file": "JTUSjIg1_i6t8kCHKm459WRhyzbi-0f7f5f2fbb.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459WRhyzbi.woff2",
+          "sha256": "0f7f5f2fbb4eae126790fe6f01659ab3ee0806e8038a941908e893020569f51a",
+          "bytes": 26368,
+          "path": "/public/vendor/fonts/montserrat/1a9e03bdfde8f9b4/files/JTUSjIg1_i6t8kCHKm459WRhyzbi-0f7f5f2fbb.woff2"
+        },
+        {
+          "file": "JTUSjIg1_i6t8kCHKm459W1hyzbi-a187b07709.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459W1hyzbi.woff2",
+          "sha256": "a187b077090fe8ae3fd2d7496aabbeae604819c718a282e0afc92df72b450766",
+          "bytes": 23828,
+          "path": "/public/vendor/fonts/montserrat/1a9e03bdfde8f9b4/files/JTUSjIg1_i6t8kCHKm459W1hyzbi-a187b07709.woff2"
+        },
+        {
+          "file": "JTUSjIg1_i6t8kCHKm459WZhyzbi-26b2403f99.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459WZhyzbi.woff2",
+          "sha256": "26b2403f995ed65fb49037a6498c074d3ec3c36031a69fc368c4c2180e2c01fa",
+          "bytes": 12928,
+          "path": "/public/vendor/fonts/montserrat/1a9e03bdfde8f9b4/files/JTUSjIg1_i6t8kCHKm459WZhyzbi-26b2403f99.woff2"
+        },
+        {
+          "file": "JTUSjIg1_i6t8kCHKm459Wdhyzbi-54d9a78b7f.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459Wdhyzbi.woff2",
+          "sha256": "54d9a78b7ff60b689ad9f3017ffac8547b5d871afec733f6c1c3ae36577ee504",
+          "bytes": 70688,
+          "path": "/public/vendor/fonts/montserrat/1a9e03bdfde8f9b4/files/JTUSjIg1_i6t8kCHKm459Wdhyzbi-54d9a78b7f.woff2"
+        },
+        {
+          "file": "JTUSjIg1_i6t8kCHKm459Wlhyw-06b16db7a9.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459Wlhyw.woff2",
+          "sha256": "06b16db7a969135d48d38c49183be7fb88d4452e2a3011957c7851941f4e4879",
+          "bytes": 37956,
+          "path": "/public/vendor/fonts/montserrat/1a9e03bdfde8f9b4/files/JTUSjIg1_i6t8kCHKm459Wlhyw-06b16db7a9.woff2"
+        }
+      ]
+    },
+    {
+      "slug": "poppins",
+      "label": "Poppins",
+      "status": "mirrored",
+      "version": "4f9a6d3e5cf7ba91",
+      "sourceCss": "https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap",
+      "license": "https://raw.githubusercontent.com/google/fonts/main/ofl/poppins/OFL.txt",
+      "licenseType": "OFL.txt",
+      "licenseSha256": "6be04893d770899a015649c7aa3b582f871b272f8747a92b78b17c3e5c8b2573",
+      "stylesheet": "/public/vendor/fonts/poppins/latest.css",
+      "immutableStylesheet": "/public/vendor/fonts/poppins/4f9a6d3e5cf7ba91/style.css",
+      "files": [
+        {
+          "file": "pxiEyp8kv8JHgFVrJJbecmNE-6b986471df.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrJJbecmNE.woff2",
+          "sha256": "6b986471df6084ba6f89749100b2731200a722d3de0e00f48e1967f21eb2adc0",
+          "bytes": 39660,
+          "path": "/public/vendor/fonts/poppins/4f9a6d3e5cf7ba91/files/pxiEyp8kv8JHgFVrJJbecmNE-6b986471df.woff2"
+        },
+        {
+          "file": "pxiEyp8kv8JHgFVrJJnecmNE-0b1fcab42c.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrJJnecmNE.woff2",
+          "sha256": "0b1fcab42c18b69bcfe9ce4799fcbff5af1621c53ffcfdc4723c6f5ec4ee3ffb",
+          "bytes": 5644,
+          "path": "/public/vendor/fonts/poppins/4f9a6d3e5cf7ba91/files/pxiEyp8kv8JHgFVrJJnecmNE-0b1fcab42c.woff2"
+        },
+        {
+          "file": "pxiEyp8kv8JHgFVrJJfecg-7d93459d86.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrJJfecg.woff2",
+          "sha256": "7d93459d86585bfcdbb7e0376056226adb25821ee54b96236fe2123e9560929f",
+          "bytes": 7884,
+          "path": "/public/vendor/fonts/poppins/4f9a6d3e5cf7ba91/files/pxiEyp8kv8JHgFVrJJfecg-7d93459d86.woff2"
+        },
+        {
+          "file": "pxiByp8kv8JHgFVrLGT9Z11lFc-K-f018c9ad67.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9Z11lFc-K.woff2",
+          "sha256": "f018c9ad67dc6c2ca9743ba407d879a251e778bfb3f1cced9dd59a9214ea0350",
+          "bytes": 39084,
+          "path": "/public/vendor/fonts/poppins/4f9a6d3e5cf7ba91/files/pxiByp8kv8JHgFVrLGT9Z11lFc-K-f018c9ad67.woff2"
+        },
+        {
+          "file": "pxiByp8kv8JHgFVrLGT9Z1JlFc-K-af5fda16a1.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9Z1JlFc-K.woff2",
+          "sha256": "af5fda16a19169e029a132374616728e1bf326d90bef5a552395c5053e21cd0f",
+          "bytes": 5484,
+          "path": "/public/vendor/fonts/poppins/4f9a6d3e5cf7ba91/files/pxiByp8kv8JHgFVrLGT9Z1JlFc-K-af5fda16a1.woff2"
+        },
+        {
+          "file": "pxiByp8kv8JHgFVrLGT9Z1xlFQ-cd36de204a.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9Z1xlFQ.woff2",
+          "sha256": "cd36de204aca2d5fa263a731f7c20009b5e3d754ba1f1e03c33e93a48f3e7446",
+          "bytes": 7748,
+          "path": "/public/vendor/fonts/poppins/4f9a6d3e5cf7ba91/files/pxiByp8kv8JHgFVrLGT9Z1xlFQ-cd36de204a.woff2"
+        },
+        {
+          "file": "pxiByp8kv8JHgFVrLEj6Z11lFc-K-58dba357cb.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLEj6Z11lFc-K.woff2",
+          "sha256": "58dba357cb1e89bf36e83f19227293f35d5d7de91215d0fcf394e705634837b5",
+          "bytes": 39292,
+          "path": "/public/vendor/fonts/poppins/4f9a6d3e5cf7ba91/files/pxiByp8kv8JHgFVrLEj6Z11lFc-K-58dba357cb.woff2"
+        },
+        {
+          "file": "pxiByp8kv8JHgFVrLEj6Z1JlFc-K-bb1f2d582e.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLEj6Z1JlFc-K.woff2",
+          "sha256": "bb1f2d582e7fba586ab70c91ef062d3becaf78b887654953863521b73665d171",
+          "bytes": 5524,
+          "path": "/public/vendor/fonts/poppins/4f9a6d3e5cf7ba91/files/pxiByp8kv8JHgFVrLEj6Z1JlFc-K-bb1f2d582e.woff2"
+        },
+        {
+          "file": "pxiByp8kv8JHgFVrLEj6Z1xlFQ-f4e80d9dfd.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLEj6Z1xlFQ.woff2",
+          "sha256": "f4e80d9dfd374d02989b87a27b5ed4cb78fbb177c27f1478e9a8b0afb7513149",
+          "bytes": 8000,
+          "path": "/public/vendor/fonts/poppins/4f9a6d3e5cf7ba91/files/pxiByp8kv8JHgFVrLEj6Z1xlFQ-f4e80d9dfd.woff2"
+        },
+        {
+          "file": "pxiByp8kv8JHgFVrLCz7Z11lFc-K-de10eb6f1f.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z11lFc-K.woff2",
+          "sha256": "de10eb6f1f452594080f69e1e4925fc68f2d594b4837c70b6c8e6ac0e8384916",
+          "bytes": 39252,
+          "path": "/public/vendor/fonts/poppins/4f9a6d3e5cf7ba91/files/pxiByp8kv8JHgFVrLCz7Z11lFc-K-de10eb6f1f.woff2"
+        },
+        {
+          "file": "pxiByp8kv8JHgFVrLCz7Z1JlFc-K-ccfd87f69e.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z1JlFc-K.woff2",
+          "sha256": "ccfd87f69ef00d811da3d06488cec4e79ec99d289cfbcbe4be42031cecae775a",
+          "bytes": 5432,
+          "path": "/public/vendor/fonts/poppins/4f9a6d3e5cf7ba91/files/pxiByp8kv8JHgFVrLCz7Z1JlFc-K-ccfd87f69e.woff2"
+        },
+        {
+          "file": "pxiByp8kv8JHgFVrLCz7Z1xlFQ-9338e65fc0.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z1xlFQ.woff2",
+          "sha256": "9338e65fc077355c7a87ae0d64cc101e23b9bf8ad78ae65f0f319c857311b526",
+          "bytes": 7816,
+          "path": "/public/vendor/fonts/poppins/4f9a6d3e5cf7ba91/files/pxiByp8kv8JHgFVrLCz7Z1xlFQ-9338e65fc0.woff2"
+        }
+      ]
+    },
+    {
+      "slug": "source-sans-3",
+      "label": "Source Sans 3",
+      "status": "mirrored",
+      "version": "099f977a2d80d1e0",
+      "sourceCss": "https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&display=swap",
+      "license": "https://raw.githubusercontent.com/google/fonts/main/ofl/sourcesans3/OFL.txt",
+      "licenseType": "OFL.txt",
+      "licenseSha256": "09746787287a289323b0ec3cff4d1a4a801331b82b7207c1e186f5d26619a392",
+      "stylesheet": "/public/vendor/fonts/source-sans-3/latest.css",
+      "immutableStylesheet": "/public/vendor/fonts/source-sans-3/099f977a2d80d1e0/style.css",
+      "files": [
+        {
+          "file": "nwpStKy2OAdR1K-IwhWudF-R3wIaZfrc-c6e007862d.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/sourcesans3/v20/nwpStKy2OAdR1K-IwhWudF-R3wIaZfrc.woff2",
+          "sha256": "c6e007862d29f6b59955f979a18508b75ec081f9d28248ccc9967522e1dd7506",
+          "bytes": 10732,
+          "path": "/public/vendor/fonts/source-sans-3/099f977a2d80d1e0/files/nwpStKy2OAdR1K-IwhWudF-R3wIaZfrc-c6e007862d.woff2"
+        },
+        {
+          "file": "nwpStKy2OAdR1K-IwhWudF-R3wsaZfrc-b6b721e08d.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/sourcesans3/v20/nwpStKy2OAdR1K-IwhWudF-R3wsaZfrc.woff2",
+          "sha256": "b6b721e08d0324b9e743858e8260463085d4c5e1e684f036f9d4a8ca6c62996f",
+          "bytes": 18496,
+          "path": "/public/vendor/fonts/source-sans-3/099f977a2d80d1e0/files/nwpStKy2OAdR1K-IwhWudF-R3wsaZfrc-b6b721e08d.woff2"
+        },
+        {
+          "file": "nwpStKy2OAdR1K-IwhWudF-R3wMaZfrc-67fbab24bd.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/sourcesans3/v20/nwpStKy2OAdR1K-IwhWudF-R3wMaZfrc.woff2",
+          "sha256": "67fbab24bd97c2161850ce1b5308fe8bb4ad1dd9ddf3c38e875b185e5bacf52d",
+          "bytes": 9748,
+          "path": "/public/vendor/fonts/source-sans-3/099f977a2d80d1e0/files/nwpStKy2OAdR1K-IwhWudF-R3wMaZfrc-67fbab24bd.woff2"
+        },
+        {
+          "file": "nwpStKy2OAdR1K-IwhWudF-R3wwaZfrc-dd6ec3878c.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/sourcesans3/v20/nwpStKy2OAdR1K-IwhWudF-R3wwaZfrc.woff2",
+          "sha256": "dd6ec3878cf37dc8b864562acf1a37bd8c9e0ca638d7f75a7cd6b6f7ae16cf3d",
+          "bytes": 14528,
+          "path": "/public/vendor/fonts/source-sans-3/099f977a2d80d1e0/files/nwpStKy2OAdR1K-IwhWudF-R3wwaZfrc-dd6ec3878c.woff2"
+        },
+        {
+          "file": "nwpStKy2OAdR1K-IwhWudF-R3wAaZfrc-a91edbcdcb.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/sourcesans3/v20/nwpStKy2OAdR1K-IwhWudF-R3wAaZfrc.woff2",
+          "sha256": "a91edbcdcb4e0f97ca0558994918fd3e489356c0f63aa0bc54972b5e513b4a59",
+          "bytes": 10360,
+          "path": "/public/vendor/fonts/source-sans-3/099f977a2d80d1e0/files/nwpStKy2OAdR1K-IwhWudF-R3wAaZfrc-a91edbcdcb.woff2"
+        },
+        {
+          "file": "nwpStKy2OAdR1K-IwhWudF-R3wEaZfrc-a85a7459bd.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/sourcesans3/v20/nwpStKy2OAdR1K-IwhWudF-R3wEaZfrc.woff2",
+          "sha256": "a85a7459bdb3cdc1136751e151a506bae653fc29ada3ca86237477df6f1b59e6",
+          "bytes": 60088,
+          "path": "/public/vendor/fonts/source-sans-3/099f977a2d80d1e0/files/nwpStKy2OAdR1K-IwhWudF-R3wEaZfrc-a85a7459bd.woff2"
+        },
+        {
+          "file": "nwpStKy2OAdR1K-IwhWudF-R3w8aZQ-19143dca07.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/sourcesans3/v20/nwpStKy2OAdR1K-IwhWudF-R3w8aZQ.woff2",
+          "sha256": "19143dca075972bc84e3fd9eab7416dd40cc565dccb2435a044bdfabe060c7d5",
+          "bytes": 28872,
+          "path": "/public/vendor/fonts/source-sans-3/099f977a2d80d1e0/files/nwpStKy2OAdR1K-IwhWudF-R3w8aZQ-19143dca07.woff2"
+        }
+      ]
+    },
+    {
+      "slug": "merriweather",
+      "label": "Merriweather",
+      "status": "mirrored",
+      "version": "9a2e80b9b562131f",
+      "sourceCss": "https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap",
+      "license": "https://raw.githubusercontent.com/google/fonts/main/ofl/merriweather/OFL.txt",
+      "licenseType": "OFL.txt",
+      "licenseSha256": "715bd349bfa6116f99e351e1548321dcfa25b91df65502d22ca8d624557697d2",
+      "stylesheet": "/public/vendor/fonts/merriweather/latest.css",
+      "immutableStylesheet": "/public/vendor/fonts/merriweather/9a2e80b9b562131f/style.css",
+      "files": [
+        {
+          "file": "u-4e0qyriQwlOrhSvowK_l5UcA6zuSYEqOzpPe3HOZJ5eX1WtLaQwmYiSeqnJ-mFqA-d1dfcd6602.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/merriweather/v33/u-4e0qyriQwlOrhSvowK_l5UcA6zuSYEqOzpPe3HOZJ5eX1WtLaQwmYiSeqnJ-mFqA.woff2",
+          "sha256": "d1dfcd6602180d56b9ffcf303019734aa6bd04ce1398bb3ac94c9213709ddfc0",
+          "bytes": 33596,
+          "path": "/public/vendor/fonts/merriweather/9a2e80b9b562131f/files/u-4e0qyriQwlOrhSvowK_l5UcA6zuSYEqOzpPe3HOZJ5eX1WtLaQwmYiSeqnJ-mFqA-d1dfcd6602.woff2"
+        },
+        {
+          "file": "u-4e0qyriQwlOrhSvowK_l5UcA6zuSYEqOzpPe3HOZJ5eX1WtLaQwmYiSequJ-mFqA-03b67ec731.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/merriweather/v33/u-4e0qyriQwlOrhSvowK_l5UcA6zuSYEqOzpPe3HOZJ5eX1WtLaQwmYiSequJ-mFqA.woff2",
+          "sha256": "03b67ec731db4d4dac223a5cb1c534559ebdb4497e7a76928df7f7de2dc8b4b1",
+          "bytes": 51808,
+          "path": "/public/vendor/fonts/merriweather/9a2e80b9b562131f/files/u-4e0qyriQwlOrhSvowK_l5UcA6zuSYEqOzpPe3HOZJ5eX1WtLaQwmYiSequJ-mFqA-03b67ec731.woff2"
+        },
+        {
+          "file": "u-4e0qyriQwlOrhSvowK_l5UcA6zuSYEqOzpPe3HOZJ5eX1WtLaQwmYiSeqlJ-mFqA-f314b5c12e.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/merriweather/v33/u-4e0qyriQwlOrhSvowK_l5UcA6zuSYEqOzpPe3HOZJ5eX1WtLaQwmYiSeqlJ-mFqA.woff2",
+          "sha256": "f314b5c12e53c5daca50a723a4d33826182f29bf7e3ebb6166b0b2864b01863f",
+          "bytes": 10956,
+          "path": "/public/vendor/fonts/merriweather/9a2e80b9b562131f/files/u-4e0qyriQwlOrhSvowK_l5UcA6zuSYEqOzpPe3HOZJ5eX1WtLaQwmYiSeqlJ-mFqA-f314b5c12e.woff2"
+        },
+        {
+          "file": "u-4e0qyriQwlOrhSvowK_l5UcA6zuSYEqOzpPe3HOZJ5eX1WtLaQwmYiSeqkJ-mFqA-8ca0880997.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/merriweather/v33/u-4e0qyriQwlOrhSvowK_l5UcA6zuSYEqOzpPe3HOZJ5eX1WtLaQwmYiSeqkJ-mFqA.woff2",
+          "sha256": "8ca0880997847953a13964d6769b6712c57aa2dc2f881f4e6e805719791daed8",
+          "bytes": 74960,
+          "path": "/public/vendor/fonts/merriweather/9a2e80b9b562131f/files/u-4e0qyriQwlOrhSvowK_l5UcA6zuSYEqOzpPe3HOZJ5eX1WtLaQwmYiSeqkJ-mFqA-8ca0880997.woff2"
+        },
+        {
+          "file": "u-4e0qyriQwlOrhSvowK_l5UcA6zuSYEqOzpPe3HOZJ5eX1WtLaQwmYiSeqqJ-k-4fbe8dd9c2.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/merriweather/v33/u-4e0qyriQwlOrhSvowK_l5UcA6zuSYEqOzpPe3HOZJ5eX1WtLaQwmYiSeqqJ-k.woff2",
+          "sha256": "4fbe8dd9c23b1fd62a988bb8a69b8e692d810f773d9ef6ebca2ba2760c7b11ee",
+          "bytes": 97548,
+          "path": "/public/vendor/fonts/merriweather/9a2e80b9b562131f/files/u-4e0qyriQwlOrhSvowK_l5UcA6zuSYEqOzpPe3HOZJ5eX1WtLaQwmYiSeqqJ-k-4fbe8dd9c2.woff2"
+        }
+      ]
+    },
+    {
+      "slug": "playfair-display",
+      "label": "Playfair Display",
+      "status": "mirrored",
+      "version": "2d8fb30aab07fb44",
+      "sourceCss": "https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap",
+      "license": "https://raw.githubusercontent.com/google/fonts/main/ofl/playfairdisplay/OFL.txt",
+      "licenseType": "OFL.txt",
+      "licenseSha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e",
+      "stylesheet": "/public/vendor/fonts/playfair-display/latest.css",
+      "immutableStylesheet": "/public/vendor/fonts/playfair-display/2d8fb30aab07fb44/style.css",
+      "files": [
+        {
+          "file": "nuFiD-vYSZviVYUb_rj3ij__anPXDTjYgFE_-c108681cba.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTjYgFE_.woff2",
+          "sha256": "c108681cba6a9820bff52f4a1a4a1d9edf356b347bd79b7c61e916028e8a8b54",
+          "bytes": 21152,
+          "path": "/public/vendor/fonts/playfair-display/2d8fb30aab07fb44/files/nuFiD-vYSZviVYUb_rj3ij__anPXDTjYgFE_-c108681cba.woff2"
+        },
+        {
+          "file": "nuFiD-vYSZviVYUb_rj3ij__anPXDTPYgFE_-ef6446229b.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTPYgFE_.woff2",
+          "sha256": "ef6446229b59773e671021650ef3882cf35806dae723ce047de87c0a6633039a",
+          "bytes": 9112,
+          "path": "/public/vendor/fonts/playfair-display/2d8fb30aab07fb44/files/nuFiD-vYSZviVYUb_rj3ij__anPXDTPYgFE_-ef6446229b.woff2"
+        },
+        {
+          "file": "nuFiD-vYSZviVYUb_rj3ij__anPXDTLYgFE_-42898ad49a.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTLYgFE_.woff2",
+          "sha256": "42898ad49a6b23f32b109243e1df596edf831015ed685f429e4dafbb181d599d",
+          "bytes": 21140,
+          "path": "/public/vendor/fonts/playfair-display/2d8fb30aab07fb44/files/nuFiD-vYSZviVYUb_rj3ij__anPXDTLYgFE_-42898ad49a.woff2"
+        },
+        {
+          "file": "nuFiD-vYSZviVYUb_rj3ij__anPXDTzYgA-e0c764a8e9.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTzYgA.woff2",
+          "sha256": "e0c764a8e9e1cce92163c55bac4b2ad6cd4cf8c696ce2289ab5c41565e65b7e2",
+          "bytes": 38404,
+          "path": "/public/vendor/fonts/playfair-display/2d8fb30aab07fb44/files/nuFiD-vYSZviVYUb_rj3ij__anPXDTzYgA-e0c764a8e9.woff2"
+        }
+      ]
+    },
+    {
+      "slug": "jetbrains-mono",
+      "label": "JetBrains Mono",
+      "status": "mirrored",
+      "version": "a1b4078561d8191e",
+      "sourceCss": "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap",
+      "license": "https://raw.githubusercontent.com/google/fonts/main/ofl/jetbrainsmono/OFL.txt",
+      "licenseType": "OFL.txt",
+      "licenseSha256": "b2fe5e8987594e9ffd1d2ca52a2f5d73eb8335243893c5d6254b5ad69269591d",
+      "stylesheet": "/public/vendor/fonts/jetbrains-mono/latest.css",
+      "immutableStylesheet": "/public/vendor/fonts/jetbrains-mono/a1b4078561d8191e/style.css",
+      "files": [
+        {
+          "file": "tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx3cwhsk-62213be8a7.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx3cwhsk.woff2",
+          "sha256": "62213be8a78b42f1e29d1452d91e2f8b3e745572a9dd98d3941e39fa00b37d76",
+          "bytes": 1640,
+          "path": "/public/vendor/fonts/jetbrains-mono/a1b4078561d8191e/files/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx3cwhsk-62213be8a7.woff2"
+        },
+        {
+          "file": "tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxTcwhsk-e17cfd15fb.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxTcwhsk.woff2",
+          "sha256": "e17cfd15fb96909d64095015f958207063a0c07191da3512df7d560a781aebdf",
+          "bytes": 8872,
+          "path": "/public/vendor/fonts/jetbrains-mono/a1b4078561d8191e/files/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxTcwhsk-e17cfd15fb.woff2"
+        },
+        {
+          "file": "tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxPcwhsk-0a557721b1.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxPcwhsk.woff2",
+          "sha256": "0a557721b1f8b36d3f3f84442689a71ca4a744300abcb46a1953f51bfc663b66",
+          "bytes": 6836,
+          "path": "/public/vendor/fonts/jetbrains-mono/a1b4078561d8191e/files/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxPcwhsk-0a557721b1.woff2"
+        },
+        {
+          "file": "tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx_cwhsk-c89b9cc0bc.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx_cwhsk.woff2",
+          "sha256": "c89b9cc0bc6262bd4f8d8494b6961601f3aefa829d08c2e3635f4d501d3a47c2",
+          "bytes": 5888,
+          "path": "/public/vendor/fonts/jetbrains-mono/a1b4078561d8191e/files/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx_cwhsk-c89b9cc0bc.woff2"
+        },
+        {
+          "file": "tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx7cwhsk-db5ff4db83.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx7cwhsk.woff2",
+          "sha256": "db5ff4db83e580426280e9337a58dc57d3a83784a1b03ad80914651594441d52",
+          "bytes": 11624,
+          "path": "/public/vendor/fonts/jetbrains-mono/a1b4078561d8191e/files/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx7cwhsk-db5ff4db83.woff2"
+        },
+        {
+          "file": "tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxDcwg-83c005d49d.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxDcwg.woff2",
+          "sha256": "83c005d49d8a6a50474c73a5a36ac0468076e9c4a29da7bdb14995d80560a5be",
+          "bytes": 31432,
+          "path": "/public/vendor/fonts/jetbrains-mono/a1b4078561d8191e/files/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxDcwg-83c005d49d.woff2"
+        }
+      ]
+    },
+    {
+      "slug": "fira-code",
+      "label": "Fira Code",
+      "status": "mirrored",
+      "version": "b3cc7e69e0e446f1",
+      "sourceCss": "https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&display=swap",
+      "license": "https://raw.githubusercontent.com/google/fonts/main/ofl/firacode/OFL.txt",
+      "licenseType": "OFL.txt",
+      "licenseSha256": "926041dac670e6922505e35ac1661a4e8d20f1ffeabbbcb5edb5544370702369",
+      "stylesheet": "/public/vendor/fonts/fira-code/latest.css",
+      "immutableStylesheet": "/public/vendor/fonts/fira-code/b3cc7e69e0e446f1/style.css",
+      "files": [
+        {
+          "file": "uU9NCBsR6Z2vfE9aq3bh0NSDulI-6d7c26d616.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/firacode/v27/uU9NCBsR6Z2vfE9aq3bh0NSDulI.woff2",
+          "sha256": "6d7c26d616350953ed751b3ba96aa1c2154b57e09effa463abb6005c2eb4b6ef",
+          "bytes": 22128,
+          "path": "/public/vendor/fonts/fira-code/b3cc7e69e0e446f1/files/uU9NCBsR6Z2vfE9aq3bh0NSDulI-6d7c26d616.woff2"
+        },
+        {
+          "file": "uU9NCBsR6Z2vfE9aq3bh2dSDulI-b0ea81e782.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/firacode/v27/uU9NCBsR6Z2vfE9aq3bh2dSDulI.woff2",
+          "sha256": "b0ea81e7827ccb1e8258b911e632b694e898fe15665fab3ed0d12bc565288a34",
+          "bytes": 11980,
+          "path": "/public/vendor/fonts/fira-code/b3cc7e69e0e446f1/files/uU9NCBsR6Z2vfE9aq3bh2dSDulI-b0ea81e782.woff2"
+        },
+        {
+          "file": "uU9NCBsR6Z2vfE9aq3bh0dSDulI-dc6cb5824a.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/firacode/v27/uU9NCBsR6Z2vfE9aq3bh0dSDulI.woff2",
+          "sha256": "dc6cb5824a57bcf2be92811dfde22c8e3ad701a8f29bb1c9f82c7b2e64a52eb0",
+          "bytes": 8608,
+          "path": "/public/vendor/fonts/fira-code/b3cc7e69e0e446f1/files/uU9NCBsR6Z2vfE9aq3bh0dSDulI-dc6cb5824a.woff2"
+        },
+        {
+          "file": "uU9NCBsR6Z2vfE9aq3bh3tSDulI-2f0318b51c.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/firacode/v27/uU9NCBsR6Z2vfE9aq3bh3tSDulI.woff2",
+          "sha256": "2f0318b51ce6418b00b597868aa877c93b272bfdbc419e404c2fece09f488cae",
+          "bytes": 13784,
+          "path": "/public/vendor/fonts/fira-code/b3cc7e69e0e446f1/files/uU9NCBsR6Z2vfE9aq3bh3tSDulI-2f0318b51c.woff2"
+        },
+        {
+          "file": "uU9NCBsR6Z2vfE9aq3bhZ_Wmh2uX-a0599035b5.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/firacode/v27/uU9NCBsR6Z2vfE9aq3bhZ_Wmh2uX.woff2",
+          "sha256": "a0599035b56206d09bc1873c2a025c647f8fb5cd7c0921999aeff7435997eb7d",
+          "bytes": 4124,
+          "path": "/public/vendor/fonts/fira-code/b3cc7e69e0e446f1/files/uU9NCBsR6Z2vfE9aq3bhZ_Wmh2uX-a0599035b5.woff2"
+        },
+        {
+          "file": "uU9NCBsR6Z2vfE9aq3bh09SDulI-801677342d.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/firacode/v27/uU9NCBsR6Z2vfE9aq3bh09SDulI.woff2",
+          "sha256": "801677342d1191c5e964719bbcb5834f5da3c39a00e1e1501f450b1379fcc116",
+          "bytes": 13272,
+          "path": "/public/vendor/fonts/fira-code/b3cc7e69e0e446f1/files/uU9NCBsR6Z2vfE9aq3bh09SDulI-801677342d.woff2"
+        },
+        {
+          "file": "uU9NCBsR6Z2vfE9aq3bh3dSD-771bf4b79a.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/firacode/v27/uU9NCBsR6Z2vfE9aq3bh3dSD.woff2",
+          "sha256": "771bf4b79a97fc005d12866168bd39d868a9dd3d5903008fe8b796723c8a56f4",
+          "bytes": 36276,
+          "path": "/public/vendor/fonts/fira-code/b3cc7e69e0e446f1/files/uU9NCBsR6Z2vfE9aq3bh3dSD-771bf4b79a.woff2"
+        }
+      ]
+    },
+    {
+      "slug": "nunito-sans",
+      "label": "Nunito Sans",
+      "status": "mirrored",
+      "version": "716eb8c918bc8ba7",
+      "sourceCss": "https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800&display=swap",
+      "license": "https://raw.githubusercontent.com/google/fonts/main/ofl/nunitosans/OFL.txt",
+      "licenseType": "OFL.txt",
+      "licenseSha256": "efbb0c9e864cef973982d9a17567e6be5c3d1759695574586f3f18c7ecca064b",
+      "stylesheet": "/public/vendor/fonts/nunito-sans/latest.css",
+      "immutableStylesheet": "/public/vendor/fonts/nunito-sans/716eb8c918bc8ba7/style.css",
+      "files": [
+        {
+          "file": "pe0TMImSLYBIv1o4X1M8ce2xCx3yop4tQpF_MeTm0lfGWVpNn64CL7U8upHZIbMV51Q42ptCp7t4R-tCKQ-8a8e11bad6.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/nunitosans/v19/pe0TMImSLYBIv1o4X1M8ce2xCx3yop4tQpF_MeTm0lfGWVpNn64CL7U8upHZIbMV51Q42ptCp7t4R-tCKQ.woff2",
+          "sha256": "8a8e11bad67c3ae75ba03c969fbe5742b8bf088f1b2ca2dd04610a352475ee37",
+          "bytes": 21752,
+          "path": "/public/vendor/fonts/nunito-sans/716eb8c918bc8ba7/files/pe0TMImSLYBIv1o4X1M8ce2xCx3yop4tQpF_MeTm0lfGWVpNn64CL7U8upHZIbMV51Q42ptCp7t4R-tCKQ-8a8e11bad6.woff2"
+        },
+        {
+          "file": "pe0TMImSLYBIv1o4X1M8ce2xCx3yop4tQpF_MeTm0lfGWVpNn64CL7U8upHZIbMV51Q42ptCp7txR-tCKQ-d3fe75d4c8.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/nunitosans/v19/pe0TMImSLYBIv1o4X1M8ce2xCx3yop4tQpF_MeTm0lfGWVpNn64CL7U8upHZIbMV51Q42ptCp7txR-tCKQ.woff2",
+          "sha256": "d3fe75d4c86f6df84f37c76ad44fa21c45778d7e14160b0294f92ec248fa144a",
+          "bytes": 16388,
+          "path": "/public/vendor/fonts/nunito-sans/716eb8c918bc8ba7/files/pe0TMImSLYBIv1o4X1M8ce2xCx3yop4tQpF_MeTm0lfGWVpNn64CL7U8upHZIbMV51Q42ptCp7txR-tCKQ-d3fe75d4c8.woff2"
+        },
+        {
+          "file": "pe0TMImSLYBIv1o4X1M8ce2xCx3yop4tQpF_MeTm0lfGWVpNn64CL7U8upHZIbMV51Q42ptCp7t6R-tCKQ-05ad6c0ccb.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/nunitosans/v19/pe0TMImSLYBIv1o4X1M8ce2xCx3yop4tQpF_MeTm0lfGWVpNn64CL7U8upHZIbMV51Q42ptCp7t6R-tCKQ.woff2",
+          "sha256": "05ad6c0ccbb6fc76af1914c0cc9572479659333cc00c236619df61222c48a886",
+          "bytes": 10308,
+          "path": "/public/vendor/fonts/nunito-sans/716eb8c918bc8ba7/files/pe0TMImSLYBIv1o4X1M8ce2xCx3yop4tQpF_MeTm0lfGWVpNn64CL7U8upHZIbMV51Q42ptCp7t6R-tCKQ-05ad6c0ccb.woff2"
+        },
+        {
+          "file": "pe0TMImSLYBIv1o4X1M8ce2xCx3yop4tQpF_MeTm0lfGWVpNn64CL7U8upHZIbMV51Q42ptCp7t7R-tCKQ-c648ee5bfd.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/nunitosans/v19/pe0TMImSLYBIv1o4X1M8ce2xCx3yop4tQpF_MeTm0lfGWVpNn64CL7U8upHZIbMV51Q42ptCp7t7R-tCKQ.woff2",
+          "sha256": "c648ee5bfda70d44b9fb628f4114d1cc4f984d050cbb4881052237ede3638a2e",
+          "bytes": 27908,
+          "path": "/public/vendor/fonts/nunito-sans/716eb8c918bc8ba7/files/pe0TMImSLYBIv1o4X1M8ce2xCx3yop4tQpF_MeTm0lfGWVpNn64CL7U8upHZIbMV51Q42ptCp7t7R-tCKQ-c648ee5bfd.woff2"
+        },
+        {
+          "file": "pe0TMImSLYBIv1o4X1M8ce2xCx3yop4tQpF_MeTm0lfGWVpNn64CL7U8upHZIbMV51Q42ptCp7t1R-s-29e3890496.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/nunitosans/v19/pe0TMImSLYBIv1o4X1M8ce2xCx3yop4tQpF_MeTm0lfGWVpNn64CL7U8upHZIbMV51Q42ptCp7t1R-s.woff2",
+          "sha256": "29e3890496844a9ea81975c52771c587c872b4eb317026422d1995b88d21b57d",
+          "bytes": 31076,
+          "path": "/public/vendor/fonts/nunito-sans/716eb8c918bc8ba7/files/pe0TMImSLYBIv1o4X1M8ce2xCx3yop4tQpF_MeTm0lfGWVpNn64CL7U8upHZIbMV51Q42ptCp7t1R-s-29e3890496.woff2"
+        }
+      ]
+    },
+    {
+      "slug": "dm-sans",
+      "label": "DM Sans",
+      "status": "mirrored",
+      "version": "f8c437d0e0b20c65",
+      "sourceCss": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap",
+      "license": "https://raw.githubusercontent.com/google/fonts/main/ofl/dmsans/OFL.txt",
+      "licenseType": "OFL.txt",
+      "licenseSha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+      "stylesheet": "/public/vendor/fonts/dm-sans/latest.css",
+      "immutableStylesheet": "/public/vendor/fonts/dm-sans/f8c437d0e0b20c65/style.css",
+      "files": [
+        {
+          "file": "rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu6-K6h9Q-a5d38fe99f.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu6-K6h9Q.woff2",
+          "sha256": "a5d38fe99f930275684999b462c7123faa063d9e44e73b4b241723d884aa0f49",
+          "bytes": 18228,
+          "path": "/public/vendor/fonts/dm-sans/f8c437d0e0b20c65/files/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu6-K6h9Q-a5d38fe99f.woff2"
+        },
+        {
+          "file": "rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4-9fea608a94.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4.woff2",
+          "sha256": "9fea608a947e67020c33cad9a6fe3d60c54119dfb8cff87768a8117a15ed7543",
+          "bytes": 36932,
+          "path": "/public/vendor/fonts/dm-sans/f8c437d0e0b20c65/files/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4-9fea608a94.woff2"
+        }
+      ]
+    },
+    {
+      "slug": "manrope",
+      "label": "Manrope",
+      "status": "mirrored",
+      "version": "1081980652e471b6",
+      "sourceCss": "https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap",
+      "license": "https://raw.githubusercontent.com/google/fonts/main/ofl/manrope/OFL.txt",
+      "licenseType": "OFL.txt",
+      "licenseSha256": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b",
+      "stylesheet": "/public/vendor/fonts/manrope/latest.css",
+      "immutableStylesheet": "/public/vendor/fonts/manrope/1081980652e471b6/style.css",
+      "files": [
+        {
+          "file": "xn7gYHE41ni1AdIRggqxSuXd-3c09135e88.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggqxSuXd.woff2",
+          "sha256": "3c09135e88bbfcd848e99be137710afbb615a8d9a73c5c48e6cb0245a162af1d",
+          "bytes": 2588,
+          "path": "/public/vendor/fonts/manrope/1081980652e471b6/files/xn7gYHE41ni1AdIRggqxSuXd-3c09135e88.woff2"
+        },
+        {
+          "file": "xn7gYHE41ni1AdIRggOxSuXd-447c49583b.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggOxSuXd.woff2",
+          "sha256": "447c49583b1b735cc6f566151db1d24354cec41076c55dd98455cfbde9e806c1",
+          "bytes": 14352,
+          "path": "/public/vendor/fonts/manrope/1081980652e471b6/files/xn7gYHE41ni1AdIRggOxSuXd-447c49583b.woff2"
+        },
+        {
+          "file": "xn7gYHE41ni1AdIRggSxSuXd-e507c109c3.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggSxSuXd.woff2",
+          "sha256": "e507c109c31789b33994646b457ee288639324516357250607c9b1398186e069",
+          "bytes": 9268,
+          "path": "/public/vendor/fonts/manrope/1081980652e471b6/files/xn7gYHE41ni1AdIRggSxSuXd-e507c109c3.woff2"
+        },
+        {
+          "file": "xn7gYHE41ni1AdIRggixSuXd-dbf64d973b.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggixSuXd.woff2",
+          "sha256": "dbf64d973b3987844df30992c93f47d24ac8935ee8c9b1e320942aeb1b367703",
+          "bytes": 8388,
+          "path": "/public/vendor/fonts/manrope/1081980652e471b6/files/xn7gYHE41ni1AdIRggixSuXd-dbf64d973b.woff2"
+        },
+        {
+          "file": "xn7gYHE41ni1AdIRggmxSuXd-2f73351190.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggmxSuXd.woff2",
+          "sha256": "2f7335119075b2079f1d882530bbc18728461612bf90743203d73a74a48f4d9b",
+          "bytes": 15160,
+          "path": "/public/vendor/fonts/manrope/1081980652e471b6/files/xn7gYHE41ni1AdIRggmxSuXd-2f73351190.woff2"
+        },
+        {
+          "file": "xn7gYHE41ni1AdIRggexSg-8c2def024c.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggexSg.woff2",
+          "sha256": "8c2def024c1bf31aacf3624ae3c4d701269b4ec3dc765c04830839f0d36b2d9e",
+          "bytes": 24532,
+          "path": "/public/vendor/fonts/manrope/1081980652e471b6/files/xn7gYHE41ni1AdIRggexSg-8c2def024c.woff2"
+        }
+      ]
+    },
+    {
+      "slug": "work-sans",
+      "label": "Work Sans",
+      "status": "mirrored",
+      "version": "24312f5d7eedfb1c",
+      "sourceCss": "https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&display=swap",
+      "license": "https://raw.githubusercontent.com/google/fonts/main/ofl/worksans/OFL.txt",
+      "licenseType": "OFL.txt",
+      "licenseSha256": "749aca05078664ce682dce1b1b10096ac397cb088c1a6df4e1bb56f0092a9272",
+      "stylesheet": "/public/vendor/fonts/work-sans/latest.css",
+      "immutableStylesheet": "/public/vendor/fonts/work-sans/24312f5d7eedfb1c/style.css",
+      "files": [
+        {
+          "file": "QGYsz_wNahGAdqQ43Rh_c6Dpp_k-b36b1cc300.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/worksans/v24/QGYsz_wNahGAdqQ43Rh_c6Dpp_k.woff2",
+          "sha256": "b36b1cc3005352fac514c5703c55bc87b431663db8fbe94e5159d366ac1216b5",
+          "bytes": 11800,
+          "path": "/public/vendor/fonts/work-sans/24312f5d7eedfb1c/files/QGYsz_wNahGAdqQ43Rh_c6Dpp_k-b36b1cc300.woff2"
+        },
+        {
+          "file": "QGYsz_wNahGAdqQ43Rh_cqDpp_k-2aa17fc7b0.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/worksans/v24/QGYsz_wNahGAdqQ43Rh_cqDpp_k.woff2",
+          "sha256": "2aa17fc7b072e46652e84bbe3dbba9ec57cdea320d89e8c951ed7cf3218c300b",
+          "bytes": 35716,
+          "path": "/public/vendor/fonts/work-sans/24312f5d7eedfb1c/files/QGYsz_wNahGAdqQ43Rh_cqDpp_k-2aa17fc7b0.woff2"
+        },
+        {
+          "file": "QGYsz_wNahGAdqQ43Rh_fKDp-1dd49afc07.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/worksans/v24/QGYsz_wNahGAdqQ43Rh_fKDp.woff2",
+          "sha256": "1dd49afc07fb2231b2ff686cbf007725fb2742271bb1f28ebd98f22a0d817343",
+          "bytes": 50316,
+          "path": "/public/vendor/fonts/work-sans/24312f5d7eedfb1c/files/QGYsz_wNahGAdqQ43Rh_fKDp-1dd49afc07.woff2"
+        }
+      ]
+    },
+    {
+      "slug": "ibm-plex-sans",
+      "label": "IBM Plex Sans",
+      "status": "mirrored",
+      "version": "62a13b9fc1a355f3",
+      "sourceCss": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap",
+      "license": "https://raw.githubusercontent.com/google/fonts/main/ofl/ibmplexsans/OFL.txt",
+      "licenseType": "OFL.txt",
+      "licenseSha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
+      "stylesheet": "/public/vendor/fonts/ibm-plex-sans/latest.css",
+      "immutableStylesheet": "/public/vendor/fonts/ibm-plex-sans/62a13b9fc1a355f3/style.css",
+      "files": [
+        {
+          "file": "zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxTKYbABA-7d0037a170.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxTKYbABA.woff2",
+          "sha256": "7d0037a170882a49e65a45c38ef195237bb07b1cc791d078379f0ac0d7ae1935",
+          "bytes": 23568,
+          "path": "/public/vendor/fonts/ibm-plex-sans/62a13b9fc1a355f3/files/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxTKYbABA-7d0037a170.woff2"
+        },
+        {
+          "file": "zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxaKYbABA-9409ee2181.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxaKYbABA.woff2",
+          "sha256": "9409ee21811f0f5272b7e1d828fe8838005b0573481ef906e7e55b63f6610ab0",
+          "bytes": 29512,
+          "path": "/public/vendor/fonts/ibm-plex-sans/62a13b9fc1a355f3/files/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxaKYbABA-9409ee2181.woff2"
+        },
+        {
+          "file": "zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxdKYbABA-f598dd0700.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxdKYbABA.woff2",
+          "sha256": "f598dd0700f155e2facfaa8ecfacace397d4c2c153e9ce37ab7ad310e8505bc2",
+          "bytes": 19500,
+          "path": "/public/vendor/fonts/ibm-plex-sans/62a13b9fc1a355f3/files/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxdKYbABA-f598dd0700.woff2"
+        },
+        {
+          "file": "zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxRKYbABA-73e7f7b1c9.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxRKYbABA.woff2",
+          "sha256": "73e7f7b1c980416ae0c2461268b14c7cfcce0668e683dc43fbb11a82a227b9f2",
+          "bytes": 13160,
+          "path": "/public/vendor/fonts/ibm-plex-sans/62a13b9fc1a355f3/files/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxRKYbABA-73e7f7b1c9.woff2"
+        },
+        {
+          "file": "zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxQKYbABA-d160e20920.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxQKYbABA.woff2",
+          "sha256": "d160e20920ae4d6556518d352d3af27a74e9b0de3d8fe17b1c1044fc75aa2f81",
+          "bytes": 30964,
+          "path": "/public/vendor/fonts/ibm-plex-sans/62a13b9fc1a355f3/files/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxQKYbABA-d160e20920.woff2"
+        },
+        {
+          "file": "zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxeKYY-e2291e842c.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxeKYY.woff2",
+          "sha256": "e2291e842cf5af167122a22881a740c7f2dda7716f1e8cd76680264f4a859470",
+          "bytes": 45712,
+          "path": "/public/vendor/fonts/ibm-plex-sans/62a13b9fc1a355f3/files/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxeKYY-e2291e842c.woff2"
+        }
+      ]
+    },
+    {
+      "slug": "space-grotesk",
+      "label": "Space Grotesk",
+      "status": "mirrored",
+      "version": "4ae202d62d7cf411",
+      "sourceCss": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap",
+      "license": "https://raw.githubusercontent.com/google/fonts/main/ofl/spacegrotesk/OFL.txt",
+      "licenseType": "OFL.txt",
+      "licenseSha256": "564ce565c371c5e5bbf286006565a7c9aa55a9f56e7ca58d56e05d649dd61a72",
+      "stylesheet": "/public/vendor/fonts/space-grotesk/latest.css",
+      "immutableStylesheet": "/public/vendor/fonts/space-grotesk/4ae202d62d7cf411/style.css",
+      "files": [
+        {
+          "file": "V8mDoQDjQSkFtoMM3T6r8E7mPb54C-s0-8895e3d498.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/spacegrotesk/v22/V8mDoQDjQSkFtoMM3T6r8E7mPb54C-s0.woff2",
+          "sha256": "8895e3d49825128bfa5238e4c96e9b432d7a3dadbe5c17c6081267398305dc71",
+          "bytes": 6712,
+          "path": "/public/vendor/fonts/space-grotesk/4ae202d62d7cf411/files/V8mDoQDjQSkFtoMM3T6r8E7mPb54C-s0-8895e3d498.woff2"
+        },
+        {
+          "file": "V8mDoQDjQSkFtoMM3T6r8E7mPb94C-s0-952dddb45d.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/spacegrotesk/v22/V8mDoQDjQSkFtoMM3T6r8E7mPb94C-s0.woff2",
+          "sha256": "952dddb45d2f96f71cbf3b7f510b24379afc3c89ea02fcf89d377b45d62c0166",
+          "bytes": 18940,
+          "path": "/public/vendor/fonts/space-grotesk/4ae202d62d7cf411/files/V8mDoQDjQSkFtoMM3T6r8E7mPb94C-s0-952dddb45d.woff2"
+        },
+        {
+          "file": "V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw-0640890476.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/spacegrotesk/v22/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2",
+          "sha256": "0640890476fc1198ab4de571fb658de443c4d85b66466ec09534a8737ab1ce9d",
+          "bytes": 22288,
+          "path": "/public/vendor/fonts/space-grotesk/4ae202d62d7cf411/files/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw-0640890476.woff2"
+        }
+      ]
+    },
+    {
+      "slug": "ubuntu",
+      "label": "Ubuntu",
+      "status": "mirrored",
+      "version": "99c16a372f6acafe",
+      "sourceCss": "https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap",
+      "license": "https://raw.githubusercontent.com/google/fonts/main/ufl/ubuntu/UFL.txt",
+      "licenseType": "UFL.txt",
+      "licenseSha256": "2f0015108d68627bd788d313f529c21ff4da2c2c42a5e1f3883acc83480f9002",
+      "stylesheet": "/public/vendor/fonts/ubuntu/latest.css",
+      "immutableStylesheet": "/public/vendor/fonts/ubuntu/99c16a372f6acafe/style.css",
+      "files": [
+        {
+          "file": "4iCs6KVjbNBYlgoKcg72j00-a9d09ab6d1.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/ubuntu/v21/4iCs6KVjbNBYlgoKcg72j00.woff2",
+          "sha256": "a9d09ab6d1c4b1b02e06a5449c7ff2632d52c87215df9727648a3201efd5951b",
+          "bytes": 24472,
+          "path": "/public/vendor/fonts/ubuntu/99c16a372f6acafe/files/4iCs6KVjbNBYlgoKcg72j00-a9d09ab6d1.woff2"
+        },
+        {
+          "file": "4iCs6KVjbNBYlgoKew72j00-c861127045.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/ubuntu/v21/4iCs6KVjbNBYlgoKew72j00.woff2",
+          "sha256": "c86112704544f597d4814625795347beffe516e15c679d52b14302ec5e149ba7",
+          "bytes": 20852,
+          "path": "/public/vendor/fonts/ubuntu/99c16a372f6acafe/files/4iCs6KVjbNBYlgoKew72j00-c861127045.woff2"
+        },
+        {
+          "file": "4iCs6KVjbNBYlgoKcw72j00-3141288b06.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/ubuntu/v21/4iCs6KVjbNBYlgoKcw72j00.woff2",
+          "sha256": "3141288b0697416cbd4a3198f70f41483efde6d3f033aba96bd47c369649bad8",
+          "bytes": 14664,
+          "path": "/public/vendor/fonts/ubuntu/99c16a372f6acafe/files/4iCs6KVjbNBYlgoKcw72j00-3141288b06.woff2"
+        },
+        {
+          "file": "4iCs6KVjbNBYlgoKfA72j00-57e110b6d4.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/ubuntu/v21/4iCs6KVjbNBYlgoKfA72j00.woff2",
+          "sha256": "57e110b6d4ff875cf8f9aedc7b818bee5143433b4c9032e0e373e40c9604a460",
+          "bytes": 15068,
+          "path": "/public/vendor/fonts/ubuntu/99c16a372f6acafe/files/4iCs6KVjbNBYlgoKfA72j00-57e110b6d4.woff2"
+        },
+        {
+          "file": "4iCs6KVjbNBYlgoKcQ72j00-7db064fa5c.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/ubuntu/v21/4iCs6KVjbNBYlgoKcQ72j00.woff2",
+          "sha256": "7db064fa5c5d305d684608744d621aa724ec4f1c6b00bb647697f4d8d3e78df1",
+          "bytes": 46980,
+          "path": "/public/vendor/fonts/ubuntu/99c16a372f6acafe/files/4iCs6KVjbNBYlgoKcQ72j00-7db064fa5c.woff2"
+        },
+        {
+          "file": "4iCs6KVjbNBYlgoKfw72-dabae363ac.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/ubuntu/v21/4iCs6KVjbNBYlgoKfw72.woff2",
+          "sha256": "dabae363ac0ae6c3b2a137a32f7132b42520a8af252f87aa6c2198f2a79cf91c",
+          "bytes": 34924,
+          "path": "/public/vendor/fonts/ubuntu/99c16a372f6acafe/files/4iCs6KVjbNBYlgoKfw72-dabae363ac.woff2"
+        },
+        {
+          "file": "4iCv6KVjbNBYlgoCjC3jvWyNL4U-3985441a30.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/ubuntu/v21/4iCv6KVjbNBYlgoCjC3jvWyNL4U.woff2",
+          "sha256": "3985441a30918afb3b3d2970029daa4a2da0c75ca8600cb881fe59d7db897938",
+          "bytes": 21812,
+          "path": "/public/vendor/fonts/ubuntu/99c16a372f6acafe/files/4iCv6KVjbNBYlgoCjC3jvWyNL4U-3985441a30.woff2"
+        },
+        {
+          "file": "4iCv6KVjbNBYlgoCjC3jtGyNL4U-7141e2f1c6.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/ubuntu/v21/4iCv6KVjbNBYlgoCjC3jtGyNL4U.woff2",
+          "sha256": "7141e2f1c644d2177574909484c430e4e254af7daf7e2a253a49bae92cdfd3d8",
+          "bytes": 18668,
+          "path": "/public/vendor/fonts/ubuntu/99c16a372f6acafe/files/4iCv6KVjbNBYlgoCjC3jtGyNL4U-7141e2f1c6.woff2"
+        },
+        {
+          "file": "4iCv6KVjbNBYlgoCjC3jvGyNL4U-87290fd818.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/ubuntu/v21/4iCv6KVjbNBYlgoCjC3jvGyNL4U.woff2",
+          "sha256": "87290fd818f42526a99faa7cd0710500c41b46a48a4c1dbdc50b72662c8b745f",
+          "bytes": 13432,
+          "path": "/public/vendor/fonts/ubuntu/99c16a372f6acafe/files/4iCv6KVjbNBYlgoCjC3jvGyNL4U-87290fd818.woff2"
+        },
+        {
+          "file": "4iCv6KVjbNBYlgoCjC3js2yNL4U-cd095d54d9.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/ubuntu/v21/4iCv6KVjbNBYlgoCjC3js2yNL4U.woff2",
+          "sha256": "cd095d54d97f9a0d83b053e8cb12bbdda12f15a5ca1a35ca510423fe6dde53f2",
+          "bytes": 13540,
+          "path": "/public/vendor/fonts/ubuntu/99c16a372f6acafe/files/4iCv6KVjbNBYlgoCjC3js2yNL4U-cd095d54d9.woff2"
+        },
+        {
+          "file": "4iCv6KVjbNBYlgoCjC3jvmyNL4U-a90dec375b.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/ubuntu/v21/4iCv6KVjbNBYlgoCjC3jvmyNL4U.woff2",
+          "sha256": "a90dec375bfc6a8b7c568da98f28b844916c5973e346f12eb55f016177e254df",
+          "bytes": 42480,
+          "path": "/public/vendor/fonts/ubuntu/99c16a372f6acafe/files/4iCv6KVjbNBYlgoCjC3jvmyNL4U-a90dec375b.woff2"
+        },
+        {
+          "file": "4iCv6KVjbNBYlgoCjC3jsGyN-428ec293d3.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/ubuntu/v21/4iCv6KVjbNBYlgoCjC3jsGyN.woff2",
+          "sha256": "428ec293d3b79af16abdca704f630c6c951744f572eddbc80e970bc9a94a33d2",
+          "bytes": 30508,
+          "path": "/public/vendor/fonts/ubuntu/99c16a372f6acafe/files/4iCv6KVjbNBYlgoCjC3jsGyN-428ec293d3.woff2"
+        },
+        {
+          "file": "4iCv6KVjbNBYlgoCxCvjvWyNL4U-f6be9c6684.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/ubuntu/v21/4iCv6KVjbNBYlgoCxCvjvWyNL4U.woff2",
+          "sha256": "f6be9c6684826134102a1f20ac9c05c72185a0b50b75d40f88e10e4de32b68c5",
+          "bytes": 20960,
+          "path": "/public/vendor/fonts/ubuntu/99c16a372f6acafe/files/4iCv6KVjbNBYlgoCxCvjvWyNL4U-f6be9c6684.woff2"
+        },
+        {
+          "file": "4iCv6KVjbNBYlgoCxCvjtGyNL4U-0cb2c5c2d5.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/ubuntu/v21/4iCv6KVjbNBYlgoCxCvjtGyNL4U.woff2",
+          "sha256": "0cb2c5c2d5750826f2ec6c675d772f8014b7bb708c28128a76beba154b43ae49",
+          "bytes": 18108,
+          "path": "/public/vendor/fonts/ubuntu/99c16a372f6acafe/files/4iCv6KVjbNBYlgoCxCvjtGyNL4U-0cb2c5c2d5.woff2"
+        },
+        {
+          "file": "4iCv6KVjbNBYlgoCxCvjvGyNL4U-b3d8897e85.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/ubuntu/v21/4iCv6KVjbNBYlgoCxCvjvGyNL4U.woff2",
+          "sha256": "b3d8897e85a2b2c70cdea0c70f28e3c29a75714c7745054fa62743831c37d616",
+          "bytes": 13204,
+          "path": "/public/vendor/fonts/ubuntu/99c16a372f6acafe/files/4iCv6KVjbNBYlgoCxCvjvGyNL4U-b3d8897e85.woff2"
+        },
+        {
+          "file": "4iCv6KVjbNBYlgoCxCvjs2yNL4U-083fb2d013.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/ubuntu/v21/4iCv6KVjbNBYlgoCxCvjs2yNL4U.woff2",
+          "sha256": "083fb2d0137ac54e05c22d540864c7e0c396609d2d5372bb867d7ba5301c114f",
+          "bytes": 13156,
+          "path": "/public/vendor/fonts/ubuntu/99c16a372f6acafe/files/4iCv6KVjbNBYlgoCxCvjs2yNL4U-083fb2d013.woff2"
+        },
+        {
+          "file": "4iCv6KVjbNBYlgoCxCvjvmyNL4U-3007358301.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/ubuntu/v21/4iCv6KVjbNBYlgoCxCvjvmyNL4U.woff2",
+          "sha256": "30073583012b73a5c05c290e601325850ddbc7c7a1241561ec9264b8744c2a86",
+          "bytes": 38020,
+          "path": "/public/vendor/fonts/ubuntu/99c16a372f6acafe/files/4iCv6KVjbNBYlgoCxCvjvmyNL4U-3007358301.woff2"
+        },
+        {
+          "file": "4iCv6KVjbNBYlgoCxCvjsGyN-3658a0717e.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/ubuntu/v21/4iCv6KVjbNBYlgoCxCvjsGyN.woff2",
+          "sha256": "3658a0717e347c1db8d80dd565584b9dc56769fbf87909c50a4a7740206ec5f7",
+          "bytes": 29844,
+          "path": "/public/vendor/fonts/ubuntu/99c16a372f6acafe/files/4iCv6KVjbNBYlgoCxCvjsGyN-3658a0717e.woff2"
+        }
+      ]
+    },
+    {
+      "slug": "oswald",
+      "label": "Oswald",
+      "status": "mirrored",
+      "version": "b7c855023590ec32",
+      "sourceCss": "https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&display=swap",
+      "license": "https://raw.githubusercontent.com/google/fonts/main/ofl/oswald/OFL.txt",
+      "licenseType": "OFL.txt",
+      "licenseSha256": "0fd731a904b729a4e02eaf5e8ebd06783edd9abe400e8882760160230675b652",
+      "stylesheet": "/public/vendor/fonts/oswald/latest.css",
+      "immutableStylesheet": "/public/vendor/fonts/oswald/b7c855023590ec32/style.css",
+      "files": [
+        {
+          "file": "TK3IWkUHHAIjg75cFRf3bXL8LICs1_Fv40pKlN4NNSeSASz7FmlbHYjedg-fd48ff70d3.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/oswald/v57/TK3IWkUHHAIjg75cFRf3bXL8LICs1_Fv40pKlN4NNSeSASz7FmlbHYjedg.woff2",
+          "sha256": "fd48ff70d399cc905ec878993b1a72b6c0a4863c46118ec413e01e1fdc3127c3",
+          "bytes": 13964,
+          "path": "/public/vendor/fonts/oswald/b7c855023590ec32/files/TK3IWkUHHAIjg75cFRf3bXL8LICs1_Fv40pKlN4NNSeSASz7FmlbHYjedg-fd48ff70d3.woff2"
+        },
+        {
+          "file": "TK3IWkUHHAIjg75cFRf3bXL8LICs1_Fv40pKlN4NNSeSASz7FmlSHYjedg-95c3d8d1db.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/oswald/v57/TK3IWkUHHAIjg75cFRf3bXL8LICs1_Fv40pKlN4NNSeSASz7FmlSHYjedg.woff2",
+          "sha256": "95c3d8d1db01b5ecd85b0d90aa81d39d24231f74de28c7418cfd8c08261fe929",
+          "bytes": 11748,
+          "path": "/public/vendor/fonts/oswald/b7c855023590ec32/files/TK3IWkUHHAIjg75cFRf3bXL8LICs1_Fv40pKlN4NNSeSASz7FmlSHYjedg-95c3d8d1db.woff2"
+        },
+        {
+          "file": "TK3IWkUHHAIjg75cFRf3bXL8LICs1_Fv40pKlN4NNSeSASz7FmlZHYjedg-0e6ae07493.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/oswald/v57/TK3IWkUHHAIjg75cFRf3bXL8LICs1_Fv40pKlN4NNSeSASz7FmlZHYjedg.woff2",
+          "sha256": "0e6ae07493c5ebae5e815123be8fe99b34f7b13dac4a0907e072e244dd7edcdd",
+          "bytes": 6204,
+          "path": "/public/vendor/fonts/oswald/b7c855023590ec32/files/TK3IWkUHHAIjg75cFRf3bXL8LICs1_Fv40pKlN4NNSeSASz7FmlZHYjedg-0e6ae07493.woff2"
+        },
+        {
+          "file": "TK3IWkUHHAIjg75cFRf3bXL8LICs1_Fv40pKlN4NNSeSASz7FmlYHYjedg-99016932b2.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/oswald/v57/TK3IWkUHHAIjg75cFRf3bXL8LICs1_Fv40pKlN4NNSeSASz7FmlYHYjedg.woff2",
+          "sha256": "99016932b273efa7d55b3a0ae9fe4babc6dbdcd7539f58a742697054f89b1142",
+          "bytes": 19104,
+          "path": "/public/vendor/fonts/oswald/b7c855023590ec32/files/TK3IWkUHHAIjg75cFRf3bXL8LICs1_Fv40pKlN4NNSeSASz7FmlYHYjedg-99016932b2.woff2"
+        },
+        {
+          "file": "TK3IWkUHHAIjg75cFRf3bXL8LICs1_Fv40pKlN4NNSeSASz7FmlWHYg-571f3457da.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/oswald/v57/TK3IWkUHHAIjg75cFRf3bXL8LICs1_Fv40pKlN4NNSeSASz7FmlWHYg.woff2",
+          "sha256": "571f3457dab507b6f2ce5394d593ca015251b69fea81ab7a546bd2368e9fc3ed",
+          "bytes": 21472,
+          "path": "/public/vendor/fonts/oswald/b7c855023590ec32/files/TK3IWkUHHAIjg75cFRf3bXL8LICs1_Fv40pKlN4NNSeSASz7FmlWHYg-571f3457da.woff2"
+        }
+      ]
+    },
+    {
+      "slug": "lora",
+      "label": "Lora",
+      "status": "mirrored",
+      "version": "700d1504504349f9",
+      "sourceCss": "https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&display=swap",
+      "license": "https://raw.githubusercontent.com/google/fonts/main/ofl/lora/OFL.txt",
+      "licenseType": "OFL.txt",
+      "licenseSha256": "1d9a970809ac804b582a6ce7f0ebc4e7fefcbfd7ff6299cad35ee656a21be716",
+      "stylesheet": "/public/vendor/fonts/lora/latest.css",
+      "immutableStylesheet": "/public/vendor/fonts/lora/700d1504504349f9/style.css",
+      "files": [
+        {
+          "file": "0QIvMX1D_JOuMwf7I-NP-0e523e4bc3.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/lora/v37/0QIvMX1D_JOuMwf7I-NP.woff2",
+          "sha256": "0e523e4bc3c6308f002a3208ea2990cb4f64282d4fbb67c12f5726d13b66eef6",
+          "bytes": 23636,
+          "path": "/public/vendor/fonts/lora/700d1504504349f9/files/0QIvMX1D_JOuMwf7I-NP-0e523e4bc3.woff2"
+        },
+        {
+          "file": "0QIvMX1D_JOuMw77I-NP-c57d9ca3bd.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/lora/v37/0QIvMX1D_JOuMw77I-NP.woff2",
+          "sha256": "c57d9ca3bd42e6bc093badc7744dd2059a78f66a3a4dc6ca40574480c870f553",
+          "bytes": 21232,
+          "path": "/public/vendor/fonts/lora/700d1504504349f9/files/0QIvMX1D_JOuMw77I-NP-c57d9ca3bd.woff2"
+        },
+        {
+          "file": "0QIvMX1D_JOuM3b7I-NP-a8c4cb778a.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/lora/v37/0QIvMX1D_JOuM3b7I-NP.woff2",
+          "sha256": "a8c4cb778ab6202d22bdea2ccc8d7e7caf802cfe0a7ce37df7b212f82341468f",
+          "bytes": 29240,
+          "path": "/public/vendor/fonts/lora/700d1504504349f9/files/0QIvMX1D_JOuM3b7I-NP-a8c4cb778a.woff2"
+        },
+        {
+          "file": "0QIvMX1D_JOuM2T7I-NP-2df52199ea.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/lora/v37/0QIvMX1D_JOuM2T7I-NP.woff2",
+          "sha256": "2df52199eac56e2ec7a735e609bb151bdab79422c3e73948f4b6580c66bb5a50",
+          "bytes": 17248,
+          "path": "/public/vendor/fonts/lora/700d1504504349f9/files/0QIvMX1D_JOuM2T7I-NP-2df52199ea.woff2"
+        },
+        {
+          "file": "0QIvMX1D_JOuMwX7I-NP-98c22de85f.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/lora/v37/0QIvMX1D_JOuMwX7I-NP.woff2",
+          "sha256": "98c22de85f6e83bcd6ae1a443e12e256fbc8de7142bec4f76b059f8ff9c2797e",
+          "bytes": 8992,
+          "path": "/public/vendor/fonts/lora/700d1504504349f9/files/0QIvMX1D_JOuMwX7I-NP-98c22de85f.woff2"
+        },
+        {
+          "file": "0QIvMX1D_JOuMwT7I-NP-2a2d9c22c9.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/lora/v37/0QIvMX1D_JOuMwT7I-NP.woff2",
+          "sha256": "2a2d9c22c9863086a23f5013fede1428585321812b25f2662542c39d02967c5e",
+          "bytes": 20088,
+          "path": "/public/vendor/fonts/lora/700d1504504349f9/files/0QIvMX1D_JOuMwT7I-NP-2a2d9c22c9.woff2"
+        },
+        {
+          "file": "0QIvMX1D_JOuMwr7Iw-ddb8c66035.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/lora/v37/0QIvMX1D_JOuMwr7Iw.woff2",
+          "sha256": "ddb8c66035104e233fc024669183aad3738b6daa16deee2ebb1241bd0f98ace1",
+          "bytes": 37788,
+          "path": "/public/vendor/fonts/lora/700d1504504349f9/files/0QIvMX1D_JOuMwr7Iw-ddb8c66035.woff2"
+        }
+      ]
+    },
+    {
+      "slug": "libre-baskerville",
+      "label": "Libre Baskerville",
+      "status": "mirrored",
+      "version": "94f494a4e6fd7e5b",
+      "sourceCss": "https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&display=swap",
+      "license": "https://raw.githubusercontent.com/google/fonts/main/ofl/librebaskerville/OFL.txt",
+      "licenseType": "OFL.txt",
+      "licenseSha256": "3624eddd4c8f8a908130a417ae7cd089c9da69899c4e0ca1a5217d0a6fae16fd",
+      "stylesheet": "/public/vendor/fonts/libre-baskerville/latest.css",
+      "immutableStylesheet": "/public/vendor/fonts/libre-baskerville/94f494a4e6fd7e5b/style.css",
+      "files": [
+        {
+          "file": "kmKnZrc3Hgbbcjq75U4uslyuy4kn0qNXaxMICA-8f7537ce3a.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/librebaskerville/v24/kmKnZrc3Hgbbcjq75U4uslyuy4kn0qNXaxMICA.woff2",
+          "sha256": "8f7537ce3a6c1c0d0e93a9530432df13953312d378713a059e9a6cf0d0cde8b9",
+          "bytes": 35468,
+          "path": "/public/vendor/fonts/libre-baskerville/94f494a4e6fd7e5b/files/kmKnZrc3Hgbbcjq75U4uslyuy4kn0qNXaxMICA-8f7537ce3a.woff2"
+        },
+        {
+          "file": "kmKnZrc3Hgbbcjq75U4uslyuy4kn0qNZaxM-22219fb90e.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/librebaskerville/v24/kmKnZrc3Hgbbcjq75U4uslyuy4kn0qNZaxM.woff2",
+          "sha256": "22219fb90e3b9bd28debd1825fe8d9a0154a0e31f8b3fa601ac1a0a5aa5e6d1b",
+          "bytes": 33872,
+          "path": "/public/vendor/fonts/libre-baskerville/94f494a4e6fd7e5b/files/kmKnZrc3Hgbbcjq75U4uslyuy4kn0qNZaxM-22219fb90e.woff2"
+        }
+      ]
+    },
+    {
+      "slug": "plus-jakarta-sans",
+      "label": "Plus Jakarta Sans",
+      "status": "mirrored",
+      "version": "52bd9f2013eb31b0",
+      "sourceCss": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap",
+      "license": "https://raw.githubusercontent.com/google/fonts/main/ofl/plusjakartasans/OFL.txt",
+      "licenseType": "OFL.txt",
+      "licenseSha256": "995c7199cab65954f545996326755daee7b63cc6b42b06c13da1f9502ab08a99",
+      "stylesheet": "/public/vendor/fonts/plus-jakarta-sans/latest.css",
+      "immutableStylesheet": "/public/vendor/fonts/plus-jakarta-sans/52bd9f2013eb31b0/style.css",
+      "files": [
+        {
+          "file": "LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko70yyygA-c46a510ab4.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko70yyygA.woff2",
+          "sha256": "c46a510ab43925a55ecfe6c2d5fad0ce1902cd48ab276621d41f7afa42e4daee",
+          "bytes": 1716,
+          "path": "/public/vendor/fonts/plus-jakarta-sans/52bd9f2013eb31b0/files/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko70yyygA-c46a510ab4.woff2"
+        },
+        {
+          "file": "LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko50yyygA-b275d12586.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko50yyygA.woff2",
+          "sha256": "b275d1258601dda240fc6a1d4a6cad56e691d898f5cdf1b0e4fd6ca0022d8e40",
+          "bytes": 8352,
+          "path": "/public/vendor/fonts/plus-jakarta-sans/52bd9f2013eb31b0/files/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko50yyygA-b275d12586.woff2"
+        },
+        {
+          "file": "LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko40yyygA-38e3b8fd80.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko40yyygA.woff2",
+          "sha256": "38e3b8fd8045048eb311d90170a4429ed2c8f405852dc3d91b5af8452758703f",
+          "bytes": 21728,
+          "path": "/public/vendor/fonts/plus-jakarta-sans/52bd9f2013eb31b0/files/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko40yyygA-38e3b8fd80.woff2"
+        },
+        {
+          "file": "LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko20yw-153fc85b70.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko20yw.woff2",
+          "sha256": "153fc85b70298beeb1d61a5f723331649e7f23bb77302a66e61cb3e2fbdb5e79",
+          "bytes": 27348,
+          "path": "/public/vendor/fonts/plus-jakarta-sans/52bd9f2013eb31b0/files/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko20yw-153fc85b70.woff2"
+        }
+      ]
+    },
+    {
+      "slug": "dosis",
+      "label": "Dosis",
+      "status": "mirrored",
+      "version": "633e2426fb49c1e1",
+      "sourceCss": "https://fonts.googleapis.com/css?family=Dosis:400,300,500,800",
+      "license": "https://raw.githubusercontent.com/google/fonts/main/ofl/dosis/OFL.txt",
+      "licenseType": "OFL.txt",
+      "licenseSha256": "6dfa3951f0c829518b284608fcc1acb196cba1536b1ae1713a49deccde1ccc53",
+      "stylesheet": "/public/vendor/fonts/dosis/latest.css",
+      "immutableStylesheet": "/public/vendor/fonts/dosis/633e2426fb49c1e1/style.css",
+      "files": [
+        {
+          "file": "HhyaU5sn9vOmLzlnC_W6EQ-1c584b47ee.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/dosis/v34/HhyaU5sn9vOmLzlnC_W6EQ.woff2",
+          "sha256": "1c584b47eea95fa4b9dfa23e544e9196410efb83efa6433ab58157e9d4239794",
+          "bytes": 7544,
+          "path": "/public/vendor/fonts/dosis/633e2426fb49c1e1/files/HhyaU5sn9vOmLzlnC_W6EQ-1c584b47ee.woff2"
+        },
+        {
+          "file": "HhyaU5sn9vOmLzlmC_W6EQ-d83b83b607.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/dosis/v34/HhyaU5sn9vOmLzlmC_W6EQ.woff2",
+          "sha256": "d83b83b607e5536f6822c4d1619a52933b05f172769c50d385f6aad5a8ac2182",
+          "bytes": 16412,
+          "path": "/public/vendor/fonts/dosis/633e2426fb49c1e1/files/HhyaU5sn9vOmLzlmC_W6EQ-d83b83b607.woff2"
+        },
+        {
+          "file": "HhyaU5sn9vOmLzloC_U-1db3f2316b.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/dosis/v34/HhyaU5sn9vOmLzloC_U.woff2",
+          "sha256": "1db3f2316b3766392a12f4a4e88221e3ce9e70b170fa4390994c47a9db10352e",
+          "bytes": 30744,
+          "path": "/public/vendor/fonts/dosis/633e2426fb49c1e1/files/HhyaU5sn9vOmLzloC_U-1db3f2316b.woff2"
+        }
+      ]
+    },
+    {
+      "slug": "barlow-condensed",
+      "label": "Barlow Condensed",
+      "status": "mirrored",
+      "version": "b0ac065893aef380",
+      "sourceCss": "https://fonts.googleapis.com/css?family=Barlow+Condensed:300,400,500,600,700,800,900",
+      "license": "https://raw.githubusercontent.com/google/fonts/main/ofl/barlowcondensed/OFL.txt",
+      "licenseType": "OFL.txt",
+      "licenseSha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f",
+      "stylesheet": "/public/vendor/fonts/barlow-condensed/latest.css",
+      "immutableStylesheet": "/public/vendor/fonts/barlow-condensed/b0ac065893aef380/style.css",
+      "files": [
+        {
+          "file": "HTxwL3I-JCGChYJ8VI-L6OO_au7B47rxz3nWuZEC-117411a43e.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B47rxz3nWuZEC.woff2",
+          "sha256": "117411a43e4b978bfa743224efbdf711598f380db883b0ed97d90c1cd3ea3f6a",
+          "bytes": 7536,
+          "path": "/public/vendor/fonts/barlow-condensed/b0ac065893aef380/files/HTxwL3I-JCGChYJ8VI-L6OO_au7B47rxz3nWuZEC-117411a43e.woff2"
+        },
+        {
+          "file": "HTxwL3I-JCGChYJ8VI-L6OO_au7B47rxz3jWuZEC-7fb4d691eb.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B47rxz3jWuZEC.woff2",
+          "sha256": "7fb4d691ebb1261f3c218bc12f9739ca9671d5d9d32757d9b7a42900b18cf82f",
+          "bytes": 13812,
+          "path": "/public/vendor/fonts/barlow-condensed/b0ac065893aef380/files/HTxwL3I-JCGChYJ8VI-L6OO_au7B47rxz3jWuZEC-7fb4d691eb.woff2"
+        },
+        {
+          "file": "HTxwL3I-JCGChYJ8VI-L6OO_au7B47rxz3bWuQ-8e0eaa0d5d.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B47rxz3bWuQ.woff2",
+          "sha256": "8e0eaa0d5d8912e268261f0efc92dec3efb8811200ee35ac29ec757943d45d04",
+          "bytes": 21080,
+          "path": "/public/vendor/fonts/barlow-condensed/b0ac065893aef380/files/HTxwL3I-JCGChYJ8VI-L6OO_au7B47rxz3bWuQ-8e0eaa0d5d.woff2"
+        },
+        {
+          "file": "HTx3L3I-JCGChYJ8VI-L6OO_au7B6x7T2kn3-9e7e7207af.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/barlowcondensed/v13/HTx3L3I-JCGChYJ8VI-L6OO_au7B6x7T2kn3.woff2",
+          "sha256": "9e7e7207af0d66872b3d480231a7f767fbc3424d42c46b41d372b40c3f0b423a",
+          "bytes": 7496,
+          "path": "/public/vendor/fonts/barlow-condensed/b0ac065893aef380/files/HTx3L3I-JCGChYJ8VI-L6OO_au7B6x7T2kn3-9e7e7207af.woff2"
+        },
+        {
+          "file": "HTx3L3I-JCGChYJ8VI-L6OO_au7B6x_T2kn3-1eb62753e2.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/barlowcondensed/v13/HTx3L3I-JCGChYJ8VI-L6OO_au7B6x_T2kn3.woff2",
+          "sha256": "1eb62753e2922d13801bed22f0a35af396035da04958d4d7fcead522fbaae4ea",
+          "bytes": 13924,
+          "path": "/public/vendor/fonts/barlow-condensed/b0ac065893aef380/files/HTx3L3I-JCGChYJ8VI-L6OO_au7B6x_T2kn3-1eb62753e2.woff2"
+        },
+        {
+          "file": "HTx3L3I-JCGChYJ8VI-L6OO_au7B6xHT2g-7fff1bb22e.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/barlowcondensed/v13/HTx3L3I-JCGChYJ8VI-L6OO_au7B6xHT2g.woff2",
+          "sha256": "7fff1bb22e5773f0d1a55d3093068b6dac4539e8bb3ac23fb9f0a729df2c7bb4",
+          "bytes": 21164,
+          "path": "/public/vendor/fonts/barlow-condensed/b0ac065893aef380/files/HTx3L3I-JCGChYJ8VI-L6OO_au7B6xHT2g-7fff1bb22e.woff2"
+        },
+        {
+          "file": "HTxwL3I-JCGChYJ8VI-L6OO_au7B4-Lwz3nWuZEC-892fed0cfb.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B4-Lwz3nWuZEC.woff2",
+          "sha256": "892fed0cfb3e65a5064277ed3f79f7098915587515b6c1e866cf8e79857bd8eb",
+          "bytes": 7524,
+          "path": "/public/vendor/fonts/barlow-condensed/b0ac065893aef380/files/HTxwL3I-JCGChYJ8VI-L6OO_au7B4-Lwz3nWuZEC-892fed0cfb.woff2"
+        },
+        {
+          "file": "HTxwL3I-JCGChYJ8VI-L6OO_au7B4-Lwz3jWuZEC-a6ff9214bf.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B4-Lwz3jWuZEC.woff2",
+          "sha256": "a6ff9214bfa7832cb91d246454fd48b10ef921e8af052d479fdf1f0ecb903504",
+          "bytes": 14180,
+          "path": "/public/vendor/fonts/barlow-condensed/b0ac065893aef380/files/HTxwL3I-JCGChYJ8VI-L6OO_au7B4-Lwz3jWuZEC-a6ff9214bf.woff2"
+        },
+        {
+          "file": "HTxwL3I-JCGChYJ8VI-L6OO_au7B4-Lwz3bWuQ-460f141ec8.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B4-Lwz3bWuQ.woff2",
+          "sha256": "460f141ec8f6c9a1516bfd2bd9fe71656246d7a9d04a0955faf53158d8970c4c",
+          "bytes": 21424,
+          "path": "/public/vendor/fonts/barlow-condensed/b0ac065893aef380/files/HTxwL3I-JCGChYJ8VI-L6OO_au7B4-Lwz3bWuQ-460f141ec8.woff2"
+        },
+        {
+          "file": "HTxwL3I-JCGChYJ8VI-L6OO_au7B4873z3nWuZEC-5598861e72.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B4873z3nWuZEC.woff2",
+          "sha256": "5598861e729ef9e8e40996cc1a4dddafa72df5981205cc929b900524e8c58890",
+          "bytes": 7696,
+          "path": "/public/vendor/fonts/barlow-condensed/b0ac065893aef380/files/HTxwL3I-JCGChYJ8VI-L6OO_au7B4873z3nWuZEC-5598861e72.woff2"
+        },
+        {
+          "file": "HTxwL3I-JCGChYJ8VI-L6OO_au7B4873z3jWuZEC-aef7edf54f.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B4873z3jWuZEC.woff2",
+          "sha256": "aef7edf54f79a5329fbca9c065b56dcec3852c680d58cf89a9ef2db6940ca4b3",
+          "bytes": 14516,
+          "path": "/public/vendor/fonts/barlow-condensed/b0ac065893aef380/files/HTxwL3I-JCGChYJ8VI-L6OO_au7B4873z3jWuZEC-aef7edf54f.woff2"
+        },
+        {
+          "file": "HTxwL3I-JCGChYJ8VI-L6OO_au7B4873z3bWuQ-215a93c696.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B4873z3bWuQ.woff2",
+          "sha256": "215a93c696f442034a46fbb382958f753fda60e30490683aeea6b235fcbb2b66",
+          "bytes": 22308,
+          "path": "/public/vendor/fonts/barlow-condensed/b0ac065893aef380/files/HTxwL3I-JCGChYJ8VI-L6OO_au7B4873z3bWuQ-215a93c696.woff2"
+        },
+        {
+          "file": "HTxwL3I-JCGChYJ8VI-L6OO_au7B46r2z3nWuZEC-6c554f2dec.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B46r2z3nWuZEC.woff2",
+          "sha256": "6c554f2decc277ef760244c5ee6b5a85840862966e2ad4d02a1bdcdfefb9afa2",
+          "bytes": 7636,
+          "path": "/public/vendor/fonts/barlow-condensed/b0ac065893aef380/files/HTxwL3I-JCGChYJ8VI-L6OO_au7B46r2z3nWuZEC-6c554f2dec.woff2"
+        },
+        {
+          "file": "HTxwL3I-JCGChYJ8VI-L6OO_au7B46r2z3jWuZEC-9d351bd922.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B46r2z3jWuZEC.woff2",
+          "sha256": "9d351bd9222bfab90f943850f8039aa73cdb40e0a6cfe4127308a48bef59d5f5",
+          "bytes": 14640,
+          "path": "/public/vendor/fonts/barlow-condensed/b0ac065893aef380/files/HTxwL3I-JCGChYJ8VI-L6OO_au7B46r2z3jWuZEC-9d351bd922.woff2"
+        },
+        {
+          "file": "HTxwL3I-JCGChYJ8VI-L6OO_au7B46r2z3bWuQ-3787a5a419.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B46r2z3bWuQ.woff2",
+          "sha256": "3787a5a419171630e6890cfa47c4da067474d005cd0ff8dc11ec090fdc3ee2b8",
+          "bytes": 22444,
+          "path": "/public/vendor/fonts/barlow-condensed/b0ac065893aef380/files/HTxwL3I-JCGChYJ8VI-L6OO_au7B46r2z3bWuQ-3787a5a419.woff2"
+        },
+        {
+          "file": "HTxwL3I-JCGChYJ8VI-L6OO_au7B47b1z3nWuZEC-87b35049bc.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B47b1z3nWuZEC.woff2",
+          "sha256": "87b35049bcb491c02a45d740cb88abd709e73cda023fbe5e28eefbff6649cdfe",
+          "bytes": 7808,
+          "path": "/public/vendor/fonts/barlow-condensed/b0ac065893aef380/files/HTxwL3I-JCGChYJ8VI-L6OO_au7B47b1z3nWuZEC-87b35049bc.woff2"
+        },
+        {
+          "file": "HTxwL3I-JCGChYJ8VI-L6OO_au7B47b1z3jWuZEC-22539b785b.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B47b1z3jWuZEC.woff2",
+          "sha256": "22539b785b3cbcee08e0722ff37fa16a18e71e4482d9078f7da79da1258e7614",
+          "bytes": 14548,
+          "path": "/public/vendor/fonts/barlow-condensed/b0ac065893aef380/files/HTxwL3I-JCGChYJ8VI-L6OO_au7B47b1z3jWuZEC-22539b785b.woff2"
+        },
+        {
+          "file": "HTxwL3I-JCGChYJ8VI-L6OO_au7B47b1z3bWuQ-2515494e8c.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B47b1z3bWuQ.woff2",
+          "sha256": "2515494e8cc2ca07c86ea78766cfa104b796aa6ed5d66821c01d51dbb0b52bce",
+          "bytes": 22464,
+          "path": "/public/vendor/fonts/barlow-condensed/b0ac065893aef380/files/HTxwL3I-JCGChYJ8VI-L6OO_au7B47b1z3bWuQ-2515494e8c.woff2"
+        },
+        {
+          "file": "HTxwL3I-JCGChYJ8VI-L6OO_au7B45L0z3nWuZEC-92a1a5a866.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B45L0z3nWuZEC.woff2",
+          "sha256": "92a1a5a866f6a16935b798f5f676f55a45dc66df2b05c416fab1951e6fa7467e",
+          "bytes": 7900,
+          "path": "/public/vendor/fonts/barlow-condensed/b0ac065893aef380/files/HTxwL3I-JCGChYJ8VI-L6OO_au7B45L0z3nWuZEC-92a1a5a866.woff2"
+        },
+        {
+          "file": "HTxwL3I-JCGChYJ8VI-L6OO_au7B45L0z3jWuZEC-62fc8c0241.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B45L0z3jWuZEC.woff2",
+          "sha256": "62fc8c02419c40cbccb8aff2de806999b1c4015936f4371d7055f7f223882f07",
+          "bytes": 14568,
+          "path": "/public/vendor/fonts/barlow-condensed/b0ac065893aef380/files/HTxwL3I-JCGChYJ8VI-L6OO_au7B45L0z3jWuZEC-62fc8c0241.woff2"
+        },
+        {
+          "file": "HTxwL3I-JCGChYJ8VI-L6OO_au7B45L0z3bWuQ-aa01966de3.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B45L0z3bWuQ.woff2",
+          "sha256": "aa01966de3f608a765a172237a3ffc6161fe4c7e3870b1a904dc6437e54c4e24",
+          "bytes": 21968,
+          "path": "/public/vendor/fonts/barlow-condensed/b0ac065893aef380/files/HTxwL3I-JCGChYJ8VI-L6OO_au7B45L0z3bWuQ-aa01966de3.woff2"
+        }
+      ]
+    },
+    {
+      "slug": "barlow",
+      "label": "Barlow",
+      "status": "mirrored",
+      "version": "b479875d7ea9c260",
+      "sourceCss": "https://fonts.googleapis.com/css?family=Barlow:300,400,500,600,700,800,900",
+      "license": "https://raw.githubusercontent.com/google/fonts/main/ofl/barlow/OFL.txt",
+      "licenseType": "OFL.txt",
+      "licenseSha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f",
+      "stylesheet": "/public/vendor/fonts/barlow/latest.css",
+      "immutableStylesheet": "/public/vendor/fonts/barlow/b479875d7ea9c260/style.css",
+      "files": [
+        {
+          "file": "7cHqv4kjgoGqM7E3p-ks6FospT4-b81915f6cf.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3p-ks6FospT4.woff2",
+          "sha256": "b81915f6cf4c1a474646ebc88b85cb61e3ad7721d42168d9386d89a86a2d86ae",
+          "bytes": 7488,
+          "path": "/public/vendor/fonts/barlow/b479875d7ea9c260/files/7cHqv4kjgoGqM7E3p-ks6FospT4-b81915f6cf.woff2"
+        },
+        {
+          "file": "7cHqv4kjgoGqM7E3p-ks6VospT4-5d396229b7.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3p-ks6VospT4.woff2",
+          "sha256": "5d396229b78ff1a9abba40931592ce7dd5b67c63ec6137d3a7a165b2356e903e",
+          "bytes": 14224,
+          "path": "/public/vendor/fonts/barlow/b479875d7ea9c260/files/7cHqv4kjgoGqM7E3p-ks6VospT4-5d396229b7.woff2"
+        },
+        {
+          "file": "7cHqv4kjgoGqM7E3p-ks51os-889347d7bc.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3p-ks51os.woff2",
+          "sha256": "889347d7bc19d53d984a12f413457fbc8b3723757464cf514121534f626dc4db",
+          "bytes": 22076,
+          "path": "/public/vendor/fonts/barlow/b479875d7ea9c260/files/7cHqv4kjgoGqM7E3p-ks51os-889347d7bc.woff2"
+        },
+        {
+          "file": "7cHpv4kjgoGqM7E_A8s52Hs-fef1e3c39d.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/barlow/v13/7cHpv4kjgoGqM7E_A8s52Hs.woff2",
+          "sha256": "fef1e3c39d06f701c21120978484610a6848dc357d1ec603421927d709016b10",
+          "bytes": 7588,
+          "path": "/public/vendor/fonts/barlow/b479875d7ea9c260/files/7cHpv4kjgoGqM7E_A8s52Hs-fef1e3c39d.woff2"
+        },
+        {
+          "file": "7cHpv4kjgoGqM7E_Ass52Hs-122b24bc2a.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/barlow/v13/7cHpv4kjgoGqM7E_Ass52Hs.woff2",
+          "sha256": "122b24bc2a90b0abe189f5229768bf2e9ba641324fe2459b48850079625934f1",
+          "bytes": 14268,
+          "path": "/public/vendor/fonts/barlow/b479875d7ea9c260/files/7cHpv4kjgoGqM7E_Ass52Hs-122b24bc2a.woff2"
+        },
+        {
+          "file": "7cHpv4kjgoGqM7E_DMs5-b0a8ad37ac.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/barlow/v13/7cHpv4kjgoGqM7E_DMs5.woff2",
+          "sha256": "b0a8ad37ac45f5fb22ced461576db72e44e295107aad7a9c8a7a4bad728fd03b",
+          "bytes": 22196,
+          "path": "/public/vendor/fonts/barlow/b479875d7ea9c260/files/7cHpv4kjgoGqM7E_DMs5-b0a8ad37ac.woff2"
+        },
+        {
+          "file": "7cHqv4kjgoGqM7E3_-gs6FospT4-ba426fe513.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3_-gs6FospT4.woff2",
+          "sha256": "ba426fe513fa9e7e053ae6cf15132bb0ee3a076c634d0a02a0d221c66d74ea5e",
+          "bytes": 7668,
+          "path": "/public/vendor/fonts/barlow/b479875d7ea9c260/files/7cHqv4kjgoGqM7E3_-gs6FospT4-ba426fe513.woff2"
+        },
+        {
+          "file": "7cHqv4kjgoGqM7E3_-gs6VospT4-3facdf66b6.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3_-gs6VospT4.woff2",
+          "sha256": "3facdf66b60778c7e64693013be7799e6686b2488dad65525b4036e211ab03e0",
+          "bytes": 14416,
+          "path": "/public/vendor/fonts/barlow/b479875d7ea9c260/files/7cHqv4kjgoGqM7E3_-gs6VospT4-3facdf66b6.woff2"
+        },
+        {
+          "file": "7cHqv4kjgoGqM7E3_-gs51os-cd759df8ef.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3_-gs51os.woff2",
+          "sha256": "cd759df8ef9efc98fee14307b4eb5ba27f08b1f8f2f3ad2872432e25c89907a8",
+          "bytes": 22008,
+          "path": "/public/vendor/fonts/barlow/b479875d7ea9c260/files/7cHqv4kjgoGqM7E3_-gs51os-cd759df8ef.woff2"
+        },
+        {
+          "file": "7cHqv4kjgoGqM7E30-8s6FospT4-d9bb523921.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E30-8s6FospT4.woff2",
+          "sha256": "d9bb523921d15e2b3fca0b22860af8b6f4a878a54c0bddd7c522588988253943",
+          "bytes": 7896,
+          "path": "/public/vendor/fonts/barlow/b479875d7ea9c260/files/7cHqv4kjgoGqM7E30-8s6FospT4-d9bb523921.woff2"
+        },
+        {
+          "file": "7cHqv4kjgoGqM7E30-8s6VospT4-b7f099c421.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E30-8s6VospT4.woff2",
+          "sha256": "b7f099c421968b583734bc631e6706bff8fc23908112a219f5f0e37f59b03b32",
+          "bytes": 14968,
+          "path": "/public/vendor/fonts/barlow/b479875d7ea9c260/files/7cHqv4kjgoGqM7E30-8s6VospT4-b7f099c421.woff2"
+        },
+        {
+          "file": "7cHqv4kjgoGqM7E30-8s51os-4b52ddd483.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E30-8s51os.woff2",
+          "sha256": "4b52ddd4836b592df0e4832b8286956883cdc651b015126bdd18f184b7f90cc3",
+          "bytes": 22772,
+          "path": "/public/vendor/fonts/barlow/b479875d7ea9c260/files/7cHqv4kjgoGqM7E30-8s51os-4b52ddd483.woff2"
+        },
+        {
+          "file": "7cHqv4kjgoGqM7E3t-4s6FospT4-73b48c8588.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3t-4s6FospT4.woff2",
+          "sha256": "73b48c8588dc2bf62ee6c47f6e5d3074dd4098e1cc3f9082752f0d5776097d66",
+          "bytes": 7848,
+          "path": "/public/vendor/fonts/barlow/b479875d7ea9c260/files/7cHqv4kjgoGqM7E3t-4s6FospT4-73b48c8588.woff2"
+        },
+        {
+          "file": "7cHqv4kjgoGqM7E3t-4s6VospT4-88c786d5fa.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3t-4s6VospT4.woff2",
+          "sha256": "88c786d5fa8700a201615bc7b8ede09d209ec5d08cc3dd0a30ea1c4baff3476f",
+          "bytes": 14836,
+          "path": "/public/vendor/fonts/barlow/b479875d7ea9c260/files/7cHqv4kjgoGqM7E3t-4s6VospT4-88c786d5fa.woff2"
+        },
+        {
+          "file": "7cHqv4kjgoGqM7E3t-4s51os-2d797dd8b3.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3t-4s51os.woff2",
+          "sha256": "2d797dd8b35dcb3413e1af9d7052b3f4f8c341a147cdcb01f4f06af80db53289",
+          "bytes": 22788,
+          "path": "/public/vendor/fonts/barlow/b479875d7ea9c260/files/7cHqv4kjgoGqM7E3t-4s51os-2d797dd8b3.woff2"
+        },
+        {
+          "file": "7cHqv4kjgoGqM7E3q-0s6FospT4-dccc9bb5cc.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3q-0s6FospT4.woff2",
+          "sha256": "dccc9bb5cc1035edaf1420572012f17b6d6a315ac900d97195035e3ac005c786",
+          "bytes": 7912,
+          "path": "/public/vendor/fonts/barlow/b479875d7ea9c260/files/7cHqv4kjgoGqM7E3q-0s6FospT4-dccc9bb5cc.woff2"
+        },
+        {
+          "file": "7cHqv4kjgoGqM7E3q-0s6VospT4-1647a6cc12.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3q-0s6VospT4.woff2",
+          "sha256": "1647a6cc123594599e459587d251f034e2f28bac2fec980bd0933c3ad13ce5e8",
+          "bytes": 15100,
+          "path": "/public/vendor/fonts/barlow/b479875d7ea9c260/files/7cHqv4kjgoGqM7E3q-0s6VospT4-1647a6cc12.woff2"
+        },
+        {
+          "file": "7cHqv4kjgoGqM7E3q-0s51os-231d487a99.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3q-0s51os.woff2",
+          "sha256": "231d487a993e28bc5567c2be8da48acd8e0a209891c11448491eab45db0f8d7c",
+          "bytes": 22976,
+          "path": "/public/vendor/fonts/barlow/b479875d7ea9c260/files/7cHqv4kjgoGqM7E3q-0s51os-231d487a99.woff2"
+        },
+        {
+          "file": "7cHqv4kjgoGqM7E3j-ws6FospT4-a5441aef37.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3j-ws6FospT4.woff2",
+          "sha256": "a5441aef37e84a12c5ddc37b431f55bacb40fef97d245e9112ec422f85d6bd37",
+          "bytes": 7888,
+          "path": "/public/vendor/fonts/barlow/b479875d7ea9c260/files/7cHqv4kjgoGqM7E3j-ws6FospT4-a5441aef37.woff2"
+        },
+        {
+          "file": "7cHqv4kjgoGqM7E3j-ws6VospT4-ff236c2a65.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3j-ws6VospT4.woff2",
+          "sha256": "ff236c2a65201d5d0213138c1721fdc7075d5691e556fda9e0a129b826dd0a85",
+          "bytes": 15076,
+          "path": "/public/vendor/fonts/barlow/b479875d7ea9c260/files/7cHqv4kjgoGqM7E3j-ws6VospT4-ff236c2a65.woff2"
+        },
+        {
+          "file": "7cHqv4kjgoGqM7E3j-ws51os-6f5d995ccc.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3j-ws51os.woff2",
+          "sha256": "6f5d995ccc4d8ffd9e8cb4c303fc1f3646d6c62d40269ef59463332f12d5b897",
+          "bytes": 22368,
+          "path": "/public/vendor/fonts/barlow/b479875d7ea9c260/files/7cHqv4kjgoGqM7E3j-ws51os-6f5d995ccc.woff2"
+        }
+      ]
+    }
+  ],
+  "externalAssetsNotMirrored": [
+    {
+      "id": "aquire",
+      "source": "https://fonts.cdnfonts.com/css/aquire",
+      "reason": "CDNFonts redistribution/web embedding licence not verified; keep upstream import until permission is established."
+    },
+    {
+      "id": "goldrops-personal-use",
+      "source": "https://fonts.cdnfonts.com/css/goldrops-personal-use",
+      "reason": "Source is explicitly personal-use; do not redistribute or self-host for a public company site without an appropriate commercial/web licence."
+    },
+    {
+      "id": "codepen-reset",
+      "source": "https://public.codepenassets.com/css/reset-2.0.min.css",
+      "reason": "Third-party CodePen asset; provenance/redistribution rights need review. It is not copied."
+    }
+  ],
+  "liveSourcesNeverMirror": [
+    {
+      "id": "ip-geolocation",
+      "description": "IP address, geolocation, locale and user/device-dependent results",
+      "policy": "Fetch live; do not persist, mirror or freeze."
+    },
+    {
+      "id": "weather-exchange-prayer",
+      "description": "Weather, exchange-rate, prayer-time and calendar feeds",
+      "policy": "Keep live API calls and existing cache/TTL behavior from api.json."
+    },
+    {
+      "id": "github-huggingface",
+      "description": "GitHub, Hugging Face and other remote public APIs",
+      "policy": "Keep live; respect API rate limits and upstream terms."
+    },
+    {
+      "id": "user-account-session",
+      "description": "Authentication, account, profile, device settings and session data",
+      "policy": "Never add to public asset registry or static public files."
+    },
+    {
+      "id": "control-room-dynamic",
+      "description": "api.json and other mutable runtime JSON",
+      "policy": "Do not copy into vendor assets; keep Control Room as its authoritative live source."
+    }
+  ],
+  "previousCatalogPreserved": false,
+  "failures": []
+}
