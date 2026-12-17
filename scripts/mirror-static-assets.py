@@ -131,7 +131,6 @@ def mirror_one(item: dict) -> dict:
         target = files_dir / file["file"]
         if not target.exists():
             target.write_bytes(file["data"])
-    rewritten = re.sub(r"/\\*[^*]*\\*/\\s*", "", rewritten)
     (version_root / "style.css").write_text(rewritten, encoding="utf-8")
     (version_root / "LICENSE.txt").write_bytes(license_bytes)
 
