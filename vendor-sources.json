@@ -155,7 +155,7 @@
     {
       "slug": "dosis",
       "label": "Dosis",
-      "cssUrl": "https://fonts.googleapis.com/css?family=Dosis:400,300,500,800",
+      "cssUrl": "https://fonts.googleapis.com/css2?family=Dosis:wght@300;400;500;800&display=swap",
       "googleFontsFolder": "dosis"
     },
     {
