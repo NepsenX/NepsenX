@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "description": "Pinned source URLs for public static vendor assets. Monthly sync only mirrors legally redistributable, version-independent files. Live APIs and mutable JSON are excluded.",
+  "generatedFor": "content.nepsenx.us.ci",
+  "mirrorPolicy": {
+    "strategy": "content-addressed immutable folders",
+    "immutablePath": "/public/vendor/fonts/<family>/<fingerprint>/",
+    "stableAlias": "/public/vendor/fonts/<family>/latest.css",
+    "keepPreviousVersions": true,
+    "requireLicenseFile": true,
+    "allowedLicenseMarkers": [
+      "SIL OPEN FONT LICENSE",
+      "APACHE LICENSE",
+      "UBUNTU FONT LICENCE",
+      "UBUNTU FONT LICENSE"
+    ],
+    "allowedFontHosts": [
+      "fonts.gstatic.com"
+    ],
+    "allowedCssHost": "fonts.googleapis.com"
+  },
+  "fonts": [
+    {
+      "slug": "inter",
+      "label": "Inter",
+      "cssUrl": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap",
+      "googleFontsFolder": "inter"
+    },
+    {
+      "slug": "roboto",
+      "label": "Roboto",
+      "cssUrl": "https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap",
+      "googleFontsFolder": "roboto"
+    },
+    {
+      "slug": "open-sans",
+      "label": "Open Sans",
+      "cssUrl": "https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap",
+      "googleFontsFolder": "opensans"
+    },
+    {
+      "slug": "lato",
+      "label": "Lato",
+      "cssUrl": "https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap",
+      "googleFontsFolder": "lato"
+    },
+    {
+      "slug": "montserrat",
+      "label": "Montserrat",
+      "cssUrl": "https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap",
+      "googleFontsFolder": "montserrat"
+    },
+    {
+      "slug": "poppins",
+      "label": "Poppins",
+      "cssUrl": "https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap",
+      "googleFontsFolder": "poppins"
+    },
+    {
+      "slug": "source-sans-3",
+      "label": "Source Sans 3",
+      "cssUrl": "https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&display=swap",
+      "googleFontsFolder": "sourcesans3"
+    },
+    {
+      "slug": "merriweather",
+      "label": "Merriweather",
+      "cssUrl": "https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap",
+      "googleFontsFolder": "merriweather"
+    },
+    {
+      "slug": "playfair-display",
+      "label": "Playfair Display",
+      "cssUrl": "https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap",
+      "googleFontsFolder": "playfairdisplay"
+    },
+    {
+      "slug": "jetbrains-mono",
+      "label": "JetBrains Mono",
+      "cssUrl": "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap",
+      "googleFontsFolder": "jetbrainsmono"
+    },
+    {
+      "slug": "fira-code",
+      "label": "Fira Code",
+      "cssUrl": "https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&display=swap",
+      "googleFontsFolder": "firacode"
+    },
+    {
+      "slug": "nunito-sans",
+      "label": "Nunito Sans",
+      "cssUrl": "https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800&display=swap",
+      "googleFontsFolder": "nunitosans"
+    },
+    {
+      "slug": "dm-sans",
+      "label": "DM Sans",
+      "cssUrl": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap",
+      "googleFontsFolder": "dmsans"
+    },
+    {
+      "slug": "manrope",
+      "label": "Manrope",
+      "cssUrl": "https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap",
+      "googleFontsFolder": "manrope"
+    },
+    {
+      "slug": "work-sans",
+      "label": "Work Sans",
+      "cssUrl": "https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&display=swap",
+      "googleFontsFolder": "worksans"
+    },
+    {
+      "slug": "ibm-plex-sans",
+      "label": "IBM Plex Sans",
+      "cssUrl": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap",
+      "googleFontsFolder": "ibmplexsans"
+    },
+    {
+      "slug": "space-grotesk",
+      "label": "Space Grotesk",
+      "cssUrl": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap",
+      "googleFontsFolder": "spacegrotesk"
+    },
+    {
+      "slug": "ubuntu",
+      "label": "Ubuntu",
+      "cssUrl": "https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap",
+      "googleFontsFolder": "ubuntu"
+    },
+    {
+      "slug": "oswald",
+      "label": "Oswald",
+      "cssUrl": "https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&display=swap",
+      "googleFontsFolder": "oswald"
+    },
+    {
+      "slug": "lora",
+      "label": "Lora",
+      "cssUrl": "https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&display=swap",
+      "googleFontsFolder": "lora"
+    },
+    {
+      "slug": "libre-baskerville",
+      "label": "Libre Baskerville",
+      "cssUrl": "https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&display=swap",
+      "googleFontsFolder": "librebaskerville"
+    },
+    {
+      "slug": "plus-jakarta-sans",
+      "label": "Plus Jakarta Sans",
+      "cssUrl": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap",
+      "googleFontsFolder": "plusjakartasans"
+    },
+    {
+      "slug": "dosis",
+      "label": "Dosis",
+      "cssUrl": "https://fonts.googleapis.com/css?family=Dosis:400,300,500,800",
+      "googleFontsFolder": "dosis"
+    },
+    {
+      "slug": "barlow-condensed",
+      "label": "Barlow Condensed",
+      "cssUrl": "https://fonts.googleapis.com/css?family=Barlow+Condensed:300,400,500,600,700,800,900",
+      "googleFontsFolder": "barlowcondensed"
+    },
+    {
+      "slug": "barlow",
+      "label": "Barlow",
+      "cssUrl": "https://fonts.googleapis.com/css?family=Barlow:300,400,500,600,700,800,900",
+      "googleFontsFolder": "barlow"
+    }
+  ],
+  "externalAssetsNotMirrored": [
+    {
+      "id": "aquire",
+      "source": "https://fonts.cdnfonts.com/css/aquire",
+      "reason": "CDNFonts redistribution/web embedding licence not verified; keep upstream import until permission is established."
+    },
+    {
+      "id": "goldrops-personal-use",
+      "source": "https://fonts.cdnfonts.com/css/goldrops-personal-use",
+      "reason": "Source is explicitly personal-use; do not redistribute or self-host for a public company site without an appropriate commercial/web licence."
+    },
+    {
+      "id": "codepen-reset",
+      "source": "https://public.codepenassets.com/css/reset-2.0.min.css",
+      "reason": "Third-party CodePen asset; provenance/redistribution rights need review. It is not copied."
+    }
+  ],
+  "liveSourcesNeverMirror": [
+    {
+      "id": "ip-geolocation",
+      "description": "IP address, geolocation, locale and user/device-dependent results",
+      "policy": "Fetch live; do not persist, mirror or freeze."
+    },
+    {
+      "id": "weather-exchange-prayer",
+      "description": "Weather, exchange-rate, prayer-time and calendar feeds",
+      "policy": "Keep live API calls and existing cache/TTL behavior from api.json."
+    },
+    {
+      "id": "github-huggingface",
+      "description": "GitHub, Hugging Face and other remote public APIs",
+      "policy": "Keep live; respect API rate limits and upstream terms."
+    },
+    {
+      "id": "user-account-session",
+      "description": "Authentication, account, profile, device settings and session data",
+      "policy": "Never add to public asset registry or static public files."
+    },
+    {
+      "id": "control-room-dynamic",
+      "description": "api.json and other mutable runtime JSON",
+      "policy": "Do not copy into vendor assets; keep Control Room as its authoritative live source."
+    }
+  ]
+}
