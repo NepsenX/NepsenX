@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "NepsenX immutable vendor asset catalog",
   "origin": "https://content.nepsenx.us.ci",
-  "generatedAt": "2026-12-17T13:24:08.789321+00:00",
+  "generatedAt": "2026-12-17T13:24:50.037729+00:00",
   "policy": {
     "strategy": "content-addressed immutable folders",
     "immutablePath": "/public/vendor/fonts/<family>/<fingerprint>/",
@@ -2351,6 +2351,18 @@
       "purpose": "Self-hosted live UI cursor asset. Source commit is immutable; browser loads it from the NepsenX content origin."
     }
   ],
+  "cursorPack": {
+    "id": "windows-11-cursors-concept-v2",
+    "sourceRepository": "https://github.com/ShumTin/Windows-11-Cursors-Concept-v2",
+    "sourceCommit": "909ef793494c36d016c06c7a736a02530f71c750",
+    "originalCreator": "JepriCreations",
+    "creatorUrl": "https://www.deviantart.com/jepricreations",
+    "assetCount": 34,
+    "assetRoot": "/public/vendor/cursors/windows-11-cursors-concept-v2/909ef793494c36d016c06c7a736a02530f71c750/",
+    "termsPath": "/public/vendor/cursors/windows-11-cursors-concept-v2/909ef793494c36d016c06c7a736a02530f71c750/SOURCE-TERMS.txt",
+    "attributionPath": "/public/vendor/cursors/windows-11-cursors-concept-v2/909ef793494c36d016c06c7a736a02530f71c750/ATTRIBUTION.txt",
+    "permission": "Free redistribution without remuneration, with required creator attribution. Not licensed for monetized distribution without separate creator permission."
+  },
   "externalAssetsNotMirrored": [
     {
       "id": "aquire",
