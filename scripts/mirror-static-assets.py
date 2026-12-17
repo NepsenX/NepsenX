@@ -26,7 +26,7 @@ CATALOG = PUBLIC / "vendor" / "catalog.json"
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
 TIMEOUT = 35
-FONT_URL = re.compile(r"""url\((['"]?)(https://[^)'"]+\.woff2(?:\?[^)'"]*)?)\1\)""", re.I)
+FONT_URL = re.compile(r"""(https://fonts\.gstatic\.com/[^)'"\s]+\.woff2(?:\?[^)'"\s]*)?)""", re.I)
 FACE_BLOCK = re.compile(r"@font-face\s*\{[^}]*\}", re.I | re.S)
 
 def request(url: str) -> bytes:
@@ -90,7 +90,7 @@ def mirror_one(item: dict) -> dict:
 
     for block in FACE_BLOCK.findall(css_text):
         urls = FONT_URL.findall(block)
-        for _quote, font_url in urls:
+        for font_url in urls:
             parsed_font = urllib.parse.urlparse(font_url)
             if parsed_font.scheme != "https" or parsed_font.hostname != "fonts.gstatic.com":
                 raise ValueError(f"Rejected external font file URL for {slug}: {font_url}")
