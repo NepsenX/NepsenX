@@ -168,7 +168,7 @@ def mirror_static_file(item: dict) -> dict:
     license_url = item["licenseUrl"]
     source = urllib.parse.urlparse(source_url)
     license_source = urllib.parse.urlparse(license_url)
-    allowed_asset_hosts = {"cdn.jsdelivr.net", "cdnjs.cloudflare.com"}
+    allowed_asset_hosts = {"cdn.jsdelivr.net", "cdnjs.cloudflare.com", "raw.githubusercontent.com"}
     allowed_license_hosts = {"cdn.jsdelivr.net", "cdnjs.cloudflare.com", "raw.githubusercontent.com"}
     if source.scheme != "https" or source.hostname not in allowed_asset_hosts:
         raise ValueError(f"Rejected static asset source: {source_url}")
@@ -191,13 +191,24 @@ def mirror_static_file(item: dict) -> dict:
     )[:16]
 
     base = Path(item["destination"])
+    if base.is_absolute() or ".." in base.parts:
+        raise ValueError(f"Rejected unsafe destination for {item['id']}: {base}")
     filename = str(item["filename"])
-    target_dir = PUBLIC / base / fingerprint
+    fixed_version_path = bool(item.get("immutableVersionPath"))
+    target_relative = base / filename if fixed_version_path else base / fingerprint / filename
+    target_dir = PUBLIC / target_relative.parent
     target_dir.mkdir(parents=True, exist_ok=True)
-    target = target_dir / filename
-    licence_target = target_dir / "LICENSE.txt"
+    target = PUBLIC / target_relative
 
-    # Content-addressed paths are immutable: never silently overwrite different bytes.
+    license_destination = Path(item.get("licenseDestination", str(base / fingerprint)))
+    if license_destination.is_absolute() or ".." in license_destination.parts:
+        raise ValueError(f"Rejected unsafe licence destination for {item['id']}: {license_destination}")
+    license_filename = str(item.get("licenseFilename", "LICENSE.txt"))
+    license_relative = license_destination / license_filename
+    licence_target = PUBLIC / license_relative
+    licence_target.parent.mkdir(parents=True, exist_ok=True)
+
+    # Source-commit paths and content-fingerprint paths are immutable: never silently overwrite different bytes.
     if target.exists() and sha256(target.read_bytes()) != asset_hash:
         raise RuntimeError(f"Immutable asset path collision: {target}")
     if not target.exists():
@@ -207,7 +218,7 @@ def mirror_static_file(item: dict) -> dict:
     if not licence_target.exists():
         licence_target.write_bytes(license_bytes)
 
-    relative = "/public/" + str((base / fingerprint / filename).as_posix())
+    relative = "/public/" + target_relative.as_posix()
     return {
         "id": item["id"],
         "label": item.get("label", item["id"]),
@@ -220,7 +231,9 @@ def mirror_static_file(item: dict) -> dict:
         "contentType": item.get("contentType", "application/octet-stream"),
         "licenseUrl": license_url,
         "licenseSha256": license_hash,
-        "licensePath": "/public/" + str((base / fingerprint / "LICENSE.txt").as_posix()),
+        "licensePath": "/public/" + license_relative.as_posix(),
+        "fingerprint": fingerprint,
+        "pathMode": "source-commit" if fixed_version_path else "content-fingerprint",
         "dataLicenseUrl": item.get("dataLicenseUrl"),
         "dataLicense": item.get("dataLicense"),
         "purpose": item.get("purpose", ""),
