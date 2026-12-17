@@ -207,7 +207,7 @@ def mirror_static_file(item: dict) -> dict:
     if not licence_target.exists():
         licence_target.write_bytes(license_bytes)
 
-    relative = "/" + str((base / fingerprint / filename).as_posix())
+    relative = "/public/" + str((base / fingerprint / filename).as_posix())
     return {
         "id": item["id"],
         "label": item.get("label", item["id"]),
@@ -220,7 +220,7 @@ def mirror_static_file(item: dict) -> dict:
         "contentType": item.get("contentType", "application/octet-stream"),
         "licenseUrl": license_url,
         "licenseSha256": license_hash,
-        "licensePath": "/" + str((base / fingerprint / "LICENSE.txt").as_posix()),
+        "licensePath": "/public/" + str((base / fingerprint / "LICENSE.txt").as_posix()),
         "dataLicenseUrl": item.get("dataLicenseUrl"),
         "dataLicense": item.get("dataLicense"),
         "purpose": item.get("purpose", ""),
