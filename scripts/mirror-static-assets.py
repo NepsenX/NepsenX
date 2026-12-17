@@ -26,8 +26,8 @@ CATALOG = PUBLIC / "vendor" / "catalog.json"
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
 TIMEOUT = 35
-FONT_URL = re.compile(r"url\\((['"]?)(https://[^)'"]+\\.woff2(?:\\?[^)'"]*)?)\\1\\)", re.I)
-FACE_BLOCK = re.compile(r"@font-face\\s*\\{[^}]*\\}", re.I | re.S)
+FONT_URL = re.compile(r"""url\((['"]?)(https://[^)'"]+\.woff2(?:\?[^)'"]*)?)\1\)""", re.I)
+FACE_BLOCK = re.compile(r"@font-face\s*\{[^}]*\}", re.I | re.S)
 
 def request(url: str) -> bytes:
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
@@ -138,8 +138,8 @@ def mirror_one(item: dict) -> dict:
     alias = family_root / "latest.css"
     alias.parent.mkdir(parents=True, exist_ok=True)
     alias.write_text(
-        f"/* Generated from {css_url}; immutable version {version}. */\\n"
-        f"@import url('/public/vendor/fonts/{slug}/{version}/style.css');\\n",
+        f"/* Generated from {css_url}; immutable version {version}. */\n"
+        f"@import url('/public/vendor/fonts/{slug}/{version}/style.css');\n",
         encoding="utf-8",
     )
 
@@ -192,7 +192,7 @@ def main() -> int:
         "failures": failures,
     }
     CATALOG.parent.mkdir(parents=True, exist_ok=True)
-    CATALOG.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    CATALOG.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     if failures:
         print(f"{len(failures)} font source(s) failed; successful mirrors were retained.")
         # Fail the workflow so failures are visible and are not silently treated as complete.
