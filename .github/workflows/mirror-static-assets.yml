@@ -74,5 +74,8 @@ jobs:
             echo "No upstream asset changes."
             exit 0
           fi
-          git commit -m "chore(vendor): sync licensed static font assets"
+          git commit -m "chore(vendor): sync licensed static assets"
+          # The source registry, headers or docs may be updated while the mirror runs.
+          # Rebase the generated asset commit on the latest main instead of losing either change.
+          git pull --rebase origin main
           git push origin main
