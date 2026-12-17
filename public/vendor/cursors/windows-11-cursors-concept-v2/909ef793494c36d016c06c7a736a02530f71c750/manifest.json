@@ -1,0 +1,224 @@
+{
+  "schemaVersion": 1,
+  "id": "windows-11-cursors-concept-v2",
+  "name": "Windows 11 Cursors Concept v2",
+  "originalCreator": "JepriCreations",
+  "sourceRepository": "https://github.com/ShumTin/Windows-11-Cursors-Concept-v2",
+  "creatorPage": "https://www.deviantart.com/jepricreations",
+  "sourceCommit": "909ef793494c36d016c06c7a736a02530f71c750",
+  "sourceTree": "909ef793494c36d016c06c7a736a02530f71c750",
+  "mirroredAt": "2026-12-17",
+  "attributionFile": "ATTRIBUTION.txt",
+  "sourceTermsFile": "SOURCE-TERMS.txt",
+  "redistribution": {
+    "allowed": "Free sharing/distribution without remuneration, with clear creator credit.",
+    "prohibited": "Paid or monetized distribution without separate written permission.",
+    "requiresAttribution": true
+  },
+  "assets": [
+    {
+      "path": "dark/appstarting.ani",
+      "sha": "8a9924bf2d71ea177686807dd5118d7f6b74631d",
+      "bytes": 158946,
+      "contentUrl": "https://content.nepsenx.us.ci/public/vendor/cursors/windows-11-cursors-concept-v2/909ef793494c36d016c06c7a736a02530f71c750/dark/appstarting.ani"
+    },
+    {
+      "path": "dark/arrow.cur",
+      "sha": "79b97c60d818abd583e25ceba67816f3d99e2d76",
+      "bytes": 4286,
+      "contentUrl": "https://content.nepsenx.us.ci/public/vendor/cursors/windows-11-cursors-concept-v2/909ef793494c36d016c06c7a736a02530f71c750/dark/arrow.cur"
+    },
+    {
+      "path": "dark/crosshair.cur",
+      "sha": "0d77fcafbb35e2caae4c2cf0064080c4c21e41ef",
+      "bytes": 4286,
+      "contentUrl": "https://content.nepsenx.us.ci/public/vendor/cursors/windows-11-cursors-concept-v2/909ef793494c36d016c06c7a736a02530f71c750/dark/crosshair.cur"
+    },
+    {
+      "path": "dark/hand.cur",
+      "sha": "3b24c8edde9541e33a8c494efd74ce922e096c31",
+      "bytes": 4286,
+      "contentUrl": "https://content.nepsenx.us.ci/public/vendor/cursors/windows-11-cursors-concept-v2/909ef793494c36d016c06c7a736a02530f71c750/dark/hand.cur"
+    },
+    {
+      "path": "dark/help.cur",
+      "sha": "b1dba21390b8f175fddf8e01cebf09c9345af858",
+      "bytes": 4286,
+      "contentUrl": "https://content.nepsenx.us.ci/public/vendor/cursors/windows-11-cursors-concept-v2/909ef793494c36d016c06c7a736a02530f71c750/dark/help.cur"
+    },
+    {
+      "path": "dark/ibeam.cur",
+      "sha": "f5685948e5b3c9eb637de027ec5cecb6b720af4c",
+      "bytes": 4286,
+      "contentUrl": "https://content.nepsenx.us.ci/public/vendor/cursors/windows-11-cursors-concept-v2/909ef793494c36d016c06c7a736a02530f71c750/dark/ibeam.cur"
+    },
+    {
+      "path": "dark/no.cur",
+      "sha": "81021eaf0043960d8aaa911e7b184704019164ee",
+      "bytes": 4286,
+      "contentUrl": "https://content.nepsenx.us.ci/public/vendor/cursors/windows-11-cursors-concept-v2/909ef793494c36d016c06c7a736a02530f71c750/dark/no.cur"
+    },
+    {
+      "path": "dark/nwpen.cur",
+      "sha": "00a8bc7f0e557e565c9cd69f77a7fd0ede3f802b",
+      "bytes": 4286,
+      "contentUrl": "https://content.nepsenx.us.ci/public/vendor/cursors/windows-11-cursors-concept-v2/909ef793494c36d016c06c7a736a02530f71c750/dark/nwpen.cur"
+    },
+    {
+      "path": "dark/person.cur",
+      "sha": "539f6935889aad480b44742b405581368b86f354",
+      "bytes": 4286,
+      "contentUrl": "https://content.nepsenx.us.ci/public/vendor/cursors/windows-11-cursors-concept-v2/909ef793494c36d016c06c7a736a02530f71c750/dark/person.cur"
+    },
+    {
+      "path": "dark/pin.cur",
+      "sha": "18f0bfe0360faa51aa81699e5579f96cbe91c95c",
+      "bytes": 4286,
+      "contentUrl": "https://content.nepsenx.us.ci/public/vendor/cursors/windows-11-cursors-concept-v2/909ef793494c36d016c06c7a736a02530f71c750/dark/pin.cur"
+    },
+    {
+      "path": "dark/sizeall.cur",
+      "sha": "d4690cfa3dbf090a4b07df458c8d28019cbe27c2",
+      "bytes": 4286,
+      "contentUrl": "https://content.nepsenx.us.ci/public/vendor/cursors/windows-11-cursors-concept-v2/909ef793494c36d016c06c7a736a02530f71c750/dark/sizeall.cur"
+    },
+    {
+      "path": "dark/sizenesw.cur",
+      "sha": "6dc8ea9ec8192e88ea7ee37862f4a148cbe1a473",
+      "bytes": 4286,
+      "contentUrl": "https://content.nepsenx.us.ci/public/vendor/cursors/windows-11-cursors-concept-v2/909ef793494c36d016c06c7a736a02530f71c750/dark/sizenesw.cur"
+    },
+    {
+      "path": "dark/sizens.cur",
+      "sha": "e2e303556ec4077a0ce2a3ff6ad8e2ffb67701d3",
+      "bytes": 4286,
+      "contentUrl": "https://content.nepsenx.us.ci/public/vendor/cursors/windows-11-cursors-concept-v2/909ef793494c36d016c06c7a736a02530f71c750/dark/sizens.cur"
+    },
+    {
+      "path": "dark/sizenwse.cur",
+      "sha": "3dc2fa31015afb8836e06dac195d237c8f916eb1",
+      "bytes": 4286,
+      "contentUrl": "https://content.nepsenx.us.ci/public/vendor/cursors/windows-11-cursors-concept-v2/909ef793494c36d016c06c7a736a02530f71c750/dark/sizenwse.cur"
+    },
+    {
+      "path": "dark/sizewe.cur",
+      "sha": "0dd2c16959d5f471a7c9525af660acc2e925f636",
+      "bytes": 4286,
+      "contentUrl": "https://content.nepsenx.us.ci/public/vendor/cursors/windows-11-cursors-concept-v2/909ef793494c36d016c06c7a736a02530f71c750/dark/sizewe.cur"
+    },
+    {
+      "path": "dark/uparrow.cur",
+      "sha": "66b3fcb717b8cb67090471cb0e57d532ef732011",
+      "bytes": 4286,
+      "contentUrl": "https://content.nepsenx.us.ci/public/vendor/cursors/windows-11-cursors-concept-v2/909ef793494c36d016c06c7a736a02530f71c750/dark/uparrow.cur"
+    },
+    {
+      "path": "dark/wait.ani",
+      "sha": "d185f683ca316605b473f40c4f39ab64ce7b70ac",
+      "bytes": 158946,
+      "contentUrl": "https://content.nepsenx.us.ci/public/vendor/cursors/windows-11-cursors-concept-v2/909ef793494c36d016c06c7a736a02530f71c750/dark/wait.ani"
+    },
+    {
+      "path": "light/appstarting.ani",
+      "sha": "53a01d5d634ab64f50903f22d817a3d93704ee6a",
+      "bytes": 158946,
+      "contentUrl": "https://content.nepsenx.us.ci/public/vendor/cursors/windows-11-cursors-concept-v2/909ef793494c36d016c06c7a736a02530f71c750/light/appstarting.ani"
+    },
+    {
+      "path": "light/arrow.cur",
+      "sha": "1d4d52970734de418d065017392b2f57cc38bb9a",
+      "bytes": 4286,
+      "contentUrl": "https://content.nepsenx.us.ci/public/vendor/cursors/windows-11-cursors-concept-v2/909ef793494c36d016c06c7a736a02530f71c750/light/arrow.cur"
+    },
+    {
+      "path": "light/crosshair.cur",
+      "sha": "0d77fcafbb35e2caae4c2cf0064080c4c21e41ef",
+      "bytes": 4286,
+      "contentUrl": "https://content.nepsenx.us.ci/public/vendor/cursors/windows-11-cursors-concept-v2/909ef793494c36d016c06c7a736a02530f71c750/light/crosshair.cur"
+    },
+    {
+      "path": "light/hand.cur",
+      "sha": "758fbba6f3dfa6fe017fd1767b8078e059c6c136",
+      "bytes": 4286,
+      "contentUrl": "https://content.nepsenx.us.ci/public/vendor/cursors/windows-11-cursors-concept-v2/909ef793494c36d016c06c7a736a02530f71c750/light/hand.cur"
+    },
+    {
+      "path": "light/help.cur",
+      "sha": "dad3800d5d6265226d4a36808dc2d24cbcb461e4",
+      "bytes": 4286,
+      "contentUrl": "https://content.nepsenx.us.ci/public/vendor/cursors/windows-11-cursors-concept-v2/909ef793494c36d016c06c7a736a02530f71c750/light/help.cur"
+    },
+    {
+      "path": "light/ibeam.cur",
+      "sha": "f5685948e5b3c9eb637de027ec5cecb6b720af4c",
+      "bytes": 4286,
+      "contentUrl": "https://content.nepsenx.us.ci/public/vendor/cursors/windows-11-cursors-concept-v2/909ef793494c36d016c06c7a736a02530f71c750/light/ibeam.cur"
+    },
+    {
+      "path": "light/no.cur",
+      "sha": "6c9438e0736daa25d6f19fd0b4702bc5ae7f732f",
+      "bytes": 4286,
+      "contentUrl": "https://content.nepsenx.us.ci/public/vendor/cursors/windows-11-cursors-concept-v2/909ef793494c36d016c06c7a736a02530f71c750/light/no.cur"
+    },
+    {
+      "path": "light/nwpen.cur",
+      "sha": "ede7fddf537d61c859f7f96b1fdf796cdaee9a1f",
+      "bytes": 4286,
+      "contentUrl": "https://content.nepsenx.us.ci/public/vendor/cursors/windows-11-cursors-concept-v2/909ef793494c36d016c06c7a736a02530f71c750/light/nwpen.cur"
+    },
+    {
+      "path": "light/person.cur",
+      "sha": "babea2b6e5115b01038d55d30fe84b20e1b6d70e",
+      "bytes": 4286,
+      "contentUrl": "https://content.nepsenx.us.ci/public/vendor/cursors/windows-11-cursors-concept-v2/909ef793494c36d016c06c7a736a02530f71c750/light/person.cur"
+    },
+    {
+      "path": "light/pin.cur",
+      "sha": "f128d906922b95d8dd9171fa10555c92e3516f2b",
+      "bytes": 4286,
+      "contentUrl": "https://content.nepsenx.us.ci/public/vendor/cursors/windows-11-cursors-concept-v2/909ef793494c36d016c06c7a736a02530f71c750/light/pin.cur"
+    },
+    {
+      "path": "light/sizeall.cur",
+      "sha": "5997bad43f53c4d4d079d90a66bc3bcaebec7451",
+      "bytes": 4286,
+      "contentUrl": "https://content.nepsenx.us.ci/public/vendor/cursors/windows-11-cursors-concept-v2/909ef793494c36d016c06c7a736a02530f71c750/light/sizeall.cur"
+    },
+    {
+      "path": "light/sizenesw.cur",
+      "sha": "7c3aafaae23df059bfa1f4946a66f0188d9b2f03",
+      "bytes": 4286,
+      "contentUrl": "https://content.nepsenx.us.ci/public/vendor/cursors/windows-11-cursors-concept-v2/909ef793494c36d016c06c7a736a02530f71c750/light/sizenesw.cur"
+    },
+    {
+      "path": "light/sizens.cur",
+      "sha": "95a19d546b1aec7994ceeb781f666a07840646a4",
+      "bytes": 4286,
+      "contentUrl": "https://content.nepsenx.us.ci/public/vendor/cursors/windows-11-cursors-concept-v2/909ef793494c36d016c06c7a736a02530f71c750/light/sizens.cur"
+    },
+    {
+      "path": "light/sizenwse.cur",
+      "sha": "6be8481c98c97e80c0c8a03dcdb5d59acdfd4806",
+      "bytes": 4286,
+      "contentUrl": "https://content.nepsenx.us.ci/public/vendor/cursors/windows-11-cursors-concept-v2/909ef793494c36d016c06c7a736a02530f71c750/light/sizenwse.cur"
+    },
+    {
+      "path": "light/sizewe.cur",
+      "sha": "1512cd580ab9ecd96e78ff4feae8bd15b1c7ec94",
+      "bytes": 4286,
+      "contentUrl": "https://content.nepsenx.us.ci/public/vendor/cursors/windows-11-cursors-concept-v2/909ef793494c36d016c06c7a736a02530f71c750/light/sizewe.cur"
+    },
+    {
+      "path": "light/uparrow.cur",
+      "sha": "4257df61caf9170ac70720fbe39d4dcca4354b25",
+      "bytes": 4286,
+      "contentUrl": "https://content.nepsenx.us.ci/public/vendor/cursors/windows-11-cursors-concept-v2/909ef793494c36d016c06c7a736a02530f71c750/light/uparrow.cur"
+    },
+    {
+      "path": "light/wait.ani",
+      "sha": "eeaf92873e1667d5942e91dbc9bef1825c4a17dd",
+      "bytes": 158946,
+      "contentUrl": "https://content.nepsenx.us.ci/public/vendor/cursors/windows-11-cursors-concept-v2/909ef793494c36d016c06c7a736a02530f71c750/light/wait.ani"
+    }
+  ]
+}

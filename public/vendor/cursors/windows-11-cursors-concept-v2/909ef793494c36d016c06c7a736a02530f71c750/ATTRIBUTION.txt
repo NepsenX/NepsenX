@@ -1,0 +1,12 @@
+Windows 11 Cursors Concept v2 — attribution and redistribution notice
+
+Original cursor pack: Windows 11 Cursors Concept v2
+Original creator: JepriCreations
+Source repository: https://github.com/ShumTin/Windows-11-Cursors-Concept-v2
+Creator page: https://www.deviantart.com/jepricreations
+Creator website: https://jepricreations.com/
+Source commit mirrored: 909ef793494c36d016c06c7a736a02530f71c750
+
+These cursor files are redistributed under the creator's written agreement in SOURCE-TERMS.txt. The agreement permits free sharing/distribution without remuneration and requires clear credit to the author. NepsenX retains this attribution and the original terms. Do not sell, bundle for payment, remove credit, or use monetized distribution for these files without separate permission from the creator.
+
+NepsenX content origin hosts these files as a free UI resource. This directory is immutable and pinned to the source commit above.
