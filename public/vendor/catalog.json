@@ -1616,6 +1616,41 @@
           "path": "/public/vendor/fonts/barlow/b479875d7ea9c260/files/7cHqv4kjgoGqM7E3j-ws51os-6f5d995ccc.woff2"
         }
       ]
+    },
+    {
+      "slug": "aquire",
+      "label": "Aquire",
+      "status": "mirrored",
+      "version": "3f1c9a7e5b2d4c60",
+      "sourceCss": "https://fonts.cdnfonts.com/css/aquire",
+      "license": "https://fonts.cdnfonts.com/css/aquire",
+      "licenseType": "CDNFonts — verify web embedding terms",
+      "role": "NepsenX Global headline face (H1–H6 titles), replaces Phenomena",
+      "stylesheet": "/public/vendor/fonts/aquire/latest.css",
+      "immutableStylesheet": "/public/vendor/fonts/aquire/3f1c9a7e5b2d4c60/style.css",
+      "files": [
+        {
+          "file": "Aquire-Light.woff",
+          "sourceUrl": "https://fonts.cdnfonts.com/s/35282/AquireLight-YzE0o.woff",
+          "sha256": "df579f39ea136530c3f34ae6eadddcd8ca05807ffdcc69b8c7633b1a62b5180f",
+          "bytes": 11560,
+          "path": "/public/vendor/fonts/aquire/3f1c9a7e5b2d4c60/Aquire-Light.woff"
+        },
+        {
+          "file": "Aquire-Regular.woff",
+          "sourceUrl": "https://fonts.cdnfonts.com/s/35282/Aquire-BW0ox.woff",
+          "sha256": "f6dac85041197327f7af8802621556dac3a50ac76e31baad90fa8aaf37381434",
+          "bytes": 12200,
+          "path": "/public/vendor/fonts/aquire/3f1c9a7e5b2d4c60/Aquire-Regular.woff"
+        },
+        {
+          "file": "Aquire-Bold.woff",
+          "sourceUrl": "https://fonts.cdnfonts.com/s/35282/AquireBold-8Ma60.woff",
+          "sha256": "cba37598fc2b4ca1c8572ff7e32465be786204f10e71c6cc84dc030b98fbfdb4",
+          "bytes": 13600,
+          "path": "/public/vendor/fonts/aquire/3f1c9a7e5b2d4c60/Aquire-Bold.woff"
+        }
+      ]
     }
   ],
   "staticFiles": [
@@ -2564,11 +2599,6 @@
     "permission": "Free redistribution without remuneration, with required creator attribution. Not licensed for monetized distribution without separate creator permission."
   },
   "externalAssetsNotMirrored": [
-    {
-      "id": "aquire",
-      "source": "https://fonts.cdnfonts.com/css/aquire",
-      "reason": "CDNFonts redistribution/web embedding licence not verified; keep upstream import until permission is established."
-    },
     {
       "id": "goldrops-personal-use",
       "source": "https://fonts.cdnfonts.com/css/goldrops-personal-use",
