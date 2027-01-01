@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "NepsenX immutable vendor asset catalog",
   "origin": "https://content.nepsenx.us.ci",
-  "generatedAt": "2027-01-01T11:14:07.044257+00:00",
+  "generatedAt": "2027-01-01T16:08:02.321593+00:00",
   "policy": {
     "strategy": "content-addressed immutable folders",
     "immutablePath": "/public/vendor/fonts/<family>/<fingerprint>/",
@@ -843,9 +843,37 @@
     {
       "slug": "work-sans",
       "label": "Work Sans",
-      "status": "failed-sync",
-      "mirror": false,
-      "error": "No WOFF2 files found for work-sans"
+      "status": "mirrored",
+      "version": "24312f5d7eedfb1c",
+      "sourceCss": "https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&display=swap",
+      "license": "https://raw.githubusercontent.com/google/fonts/main/ofl/worksans/OFL.txt",
+      "licenseType": "OFL.txt",
+      "licenseSha256": "749aca05078664ce682dce1b1b10096ac397cb088c1a6df4e1bb56f0092a9272",
+      "stylesheet": "/public/vendor/fonts/work-sans/latest.css",
+      "immutableStylesheet": "/public/vendor/fonts/work-sans/24312f5d7eedfb1c/style.css",
+      "files": [
+        {
+          "file": "QGYsz_wNahGAdqQ43Rh_c6Dpp_k-b36b1cc300.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/worksans/v24/QGYsz_wNahGAdqQ43Rh_c6Dpp_k.woff2",
+          "sha256": "b36b1cc3005352fac514c5703c55bc87b431663db8fbe94e5159d366ac1216b5",
+          "bytes": 11800,
+          "path": "/public/vendor/fonts/work-sans/24312f5d7eedfb1c/files/QGYsz_wNahGAdqQ43Rh_c6Dpp_k-b36b1cc300.woff2"
+        },
+        {
+          "file": "QGYsz_wNahGAdqQ43Rh_cqDpp_k-2aa17fc7b0.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/worksans/v24/QGYsz_wNahGAdqQ43Rh_cqDpp_k.woff2",
+          "sha256": "2aa17fc7b072e46652e84bbe3dbba9ec57cdea320d89e8c951ed7cf3218c300b",
+          "bytes": 35716,
+          "path": "/public/vendor/fonts/work-sans/24312f5d7eedfb1c/files/QGYsz_wNahGAdqQ43Rh_cqDpp_k-2aa17fc7b0.woff2"
+        },
+        {
+          "file": "QGYsz_wNahGAdqQ43Rh_fKDp-1dd49afc07.woff2",
+          "sourceUrl": "https://fonts.gstatic.com/s/worksans/v24/QGYsz_wNahGAdqQ43Rh_fKDp.woff2",
+          "sha256": "1dd49afc07fb2231b2ff686cbf007725fb2742271bb1f28ebd98f22a0d817343",
+          "bytes": 50316,
+          "path": "/public/vendor/fonts/work-sans/24312f5d7eedfb1c/files/QGYsz_wNahGAdqQ43Rh_fKDp-1dd49afc07.woff2"
+        }
+      ]
     },
     {
       "slug": "ibm-plex-sans",
@@ -1620,37 +1648,9 @@
     {
       "slug": "aquire",
       "label": "Aquire",
-      "status": "mirrored",
-      "version": "3f1c9a7e5b2d4c60",
-      "sourceCss": "https://fonts.cdnfonts.com/css/aquire",
-      "license": "https://fonts.cdnfonts.com/css/aquire",
-      "licenseType": "CDNFonts — verify web embedding terms",
-      "role": "NepsenX Global headline face (H1–H6 titles), replaces Phenomena",
-      "stylesheet": "/public/vendor/fonts/aquire/latest.css",
-      "immutableStylesheet": "/public/vendor/fonts/aquire/3f1c9a7e5b2d4c60/style.css",
-      "files": [
-        {
-          "file": "Aquire-Light.woff",
-          "sourceUrl": "https://fonts.cdnfonts.com/s/35282/AquireLight-YzE0o.woff",
-          "sha256": "df579f39ea136530c3f34ae6eadddcd8ca05807ffdcc69b8c7633b1a62b5180f",
-          "bytes": 11560,
-          "path": "/public/vendor/fonts/aquire/3f1c9a7e5b2d4c60/Aquire-Light.woff"
-        },
-        {
-          "file": "Aquire-Regular.woff",
-          "sourceUrl": "https://fonts.cdnfonts.com/s/35282/Aquire-BW0ox.woff",
-          "sha256": "f6dac85041197327f7af8802621556dac3a50ac76e31baad90fa8aaf37381434",
-          "bytes": 12200,
-          "path": "/public/vendor/fonts/aquire/3f1c9a7e5b2d4c60/Aquire-Regular.woff"
-        },
-        {
-          "file": "Aquire-Bold.woff",
-          "sourceUrl": "https://fonts.cdnfonts.com/s/35282/AquireBold-8Ma60.woff",
-          "sha256": "cba37598fc2b4ca1c8572ff7e32465be786204f10e71c6cc84dc030b98fbfdb4",
-          "bytes": 13600,
-          "path": "/public/vendor/fonts/aquire/3f1c9a7e5b2d4c60/Aquire-Bold.woff"
-        }
-      ]
+      "status": "failed-sync",
+      "mirror": false,
+      "error": "'cssUrl'"
     }
   ],
   "staticFiles": [
@@ -2640,8 +2640,8 @@
   "previousCatalogPreserved": true,
   "failures": [
     {
-      "slug": "work-sans",
-      "error": "No WOFF2 files found for work-sans"
+      "slug": "aquire",
+      "error": "'cssUrl'"
     }
   ]
 }
